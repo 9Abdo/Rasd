@@ -1,0 +1,14 @@
+.git
+.venv
+**/.venv
+**/__pycache__
+**/*.pyc
+.pytest_cache
+churn.db
+*.sqlite3
+frontend/node_modules
+frontend/dist
+laravel-backend/vendor
+laravel-backend/storage/logs
+data/*
+!data/sample_upload.csv

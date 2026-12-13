@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>رَصْد | دليل مذاكرة التقييم الثاني</title>
+<style>
+@font-face{font-family:Tajawal;src:url("assets/Tajawal-Regular.ttf") format("truetype");font-weight:400}
+@font-face{font-family:Tajawal;src:url("assets/Tajawal-Bold.ttf") format("truetype");font-weight:700}
+:root{--purple:#5b2c91;--lav:#f2eaf8;--pale:#faf7fc;--ink:#292333;--muted:#706879;--line:#ddd2e8;--amber:#8b5a16}
+*{box-sizing:border-box}
+@page{size:A4;margin:14mm 15mm 19mm;@bottom-left{content:counter(page);font:8pt Arial;color:#706879}@bottom-right{content:"رَصْد | دليل مذاكرة التقييم الثاني";font:8pt Tajawal;color:#706879}}
+body{margin:0;color:var(--ink);font:10pt/1.55 Tajawal,Arial,sans-serif;direction:rtl}
+section.page{break-after:page;min-height:258mm;position:relative}
+section.page:last-child{break-after:auto}
+h1,h2,h3,p{margin:0}
+h1{font-size:23pt;color:var(--purple);line-height:1.35}
+h2{font-size:15pt;color:var(--purple);border-right:4px solid var(--purple);background:var(--lav);padding:5px 10px;margin:0 0 11px}
+h3{font-size:11.5pt;color:var(--purple);margin:10px 0 4px}
+p{margin:0 0 8px}
+.subtitle{font-size:13pt;margin-top:8px}
+.eyebrow{color:#8e44ad;font-weight:700}
+.ltr{direction:ltr;unicode-bidi:isolate;display:inline-block;font-family:Arial,sans-serif}
+.callout{border:1px solid #f2d9ae;background:#fff5e5;color:#795013;border-radius:7px;padding:8px 10px;margin:8px 0}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.card{border:1px solid var(--line);border-radius:8px;background:var(--pale);padding:10px}
+.card strong{display:block;color:var(--purple);margin-bottom:4px}
+table{width:100%;border-collapse:collapse;margin:8px 0;font-size:9pt}
+th{background:var(--purple);color:white;text-align:right}
+th,td{border:1px solid var(--line);padding:6px;vertical-align:top}
+tbody tr:nth-child(even){background:var(--pale)}
+ul,ol{margin:5px 0 9px;padding-right:22px}
+li{margin:3px 0}
+figure{margin:5px 0;text-align:center;break-inside:avoid}
+figure img{max-width:100%;max-height:87mm;object-fit:contain;border:1px solid var(--line);border-radius:5px}
+figcaption{color:var(--muted);font-size:8.5pt;margin-top:3px}
+.ui-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.ui-grid figure img{height:55mm;width:100%;object-fit:contain}
+.metric{font-size:17pt;font-weight:700;color:var(--purple);direction:ltr;text-align:center}
+.metric-card{text-align:center;border:1px solid var(--line);border-radius:8px;padding:8px;background:var(--pale)}
+.metric-card small{display:block;color:var(--muted)}
+.work{margin:10px 0 12px;break-inside:avoid}
+.work-title{direction:ltr;unicode-bidi:embed;text-align:left;font:9pt/1.4 Arial,sans-serif;color:#3f2858}
+.work p{margin:4px 0}
+.ref{direction:ltr;unicode-bidi:embed;text-align:left;font:8.4pt/1.4 Arial,sans-serif;margin:0 0 8px;overflow-wrap:anywhere}
+.flow{display:flex;align-items:stretch;gap:7px;margin:12px 0;direction:rtl}
+.flow div{flex:1;background:var(--lav);border:1px solid var(--line);border-radius:7px;padding:9px;text-align:center}
+.flow b{display:block;color:var(--purple);direction:ltr}
+.flow span{font-size:8.5pt}
+.cover{padding-top:27mm}
+.cover-image{margin-top:16mm}
+.cover-image img{max-height:75mm}
+.meta{margin-top:13mm;color:var(--muted)}
+.small{font-size:8.6pt;color:var(--muted)}
+@media screen{body{background:#eee}.page{background:white;width:210mm;margin:10mm auto;padding:14mm 15mm 19mm;box-shadow:0 2px 14px #0002}}
+</style>
+</head>
+<body>
+<section class="page cover">
+  <div class="eyebrow">شرح سهل لمتطلبات المعيدة</div>
+  <h1>رَصْد <span class="ltr">| RASD</span></h1>
+  <p class="subtitle">الواجهة · نموذج التنبؤ · النتائج · 12 دراسة سابقة · مساهماتنا</p>
+  <p>دليل مختصر للمذاكرة وشرح المشروع، مبني على الملفات والنتائج الموجودة فعلًا.</p>
+  <figure class="cover-image"><img src="assets/model.png" alt="مقاييس نموذج رصد"></figure>
+  <p class="meta">أسماء الفريق: ____________________　 الجامعة/المقرر: ____________________</p>
+  <p>المعيدة/المشرف: ____________________　 التاريخ: ____________________</p>
+</section>
+
+<section class="page">
+  <h2>1. فكرة المشروع وطريقة استخدامه</h2>
+  <h3>الفكرة في سطر واحد</h3>
+  <p>رَصْد موقع يقرأ بيانات العملاء، ثم يساعد فريق خدمة العملاء على معرفة من قد يكون أكثر عرضة لإلغاء اشتراكه.</p>
+  <h3>ماذا يفعل المستخدم؟</h3>
+  <table><thead><tr><th>الخطوة</th><th>ببساطة</th></tr></thead><tbody>
+    <tr><td>1. الدخول</td><td>يفتح المستخدم حسابه.</td></tr>
+    <tr><td>2. رفع الملف</td><td>يرفع ملف العملاء؛ ويتأكد النظام من الأعمدة والبيانات المطلوبة.</td></tr>
+    <tr><td>3. التحليل</td><td>يفحص النموذج بيانات كل عميل ويقدّر احتمال تركه للخدمة.</td></tr>
+    <tr><td>4. مراجعة النتيجة</td><td>يشاهد المستخدم ملخصًا وقائمة عملاء مرتبة حسب مستوى الخطر.</td></tr>
+    <tr><td>5. المتابعة</td><td>يختار الفريق من يتواصل معه؛ التنبؤ لا يتواصل مع العميل تلقائيًا.</td></tr>
+  </tbody></table>
+  <div class="callout"><b>مهم:</b> النتيجة تقدير لمساعدة الفريق، وليست تأكيدًا أن العميل سيغادر. إرسال الحملات في الوضع التجريبي لا يرسل رسائل حقيقية.</div>
+</section>
+
+<section class="page">
+  <h2>2. الواجهة وتجربة المستخدم</h2>
+  <p>هذه صور حقيقية من المشروع، والواجهة تدعم العربية والإنجليزية.</p>
+  <div class="ui-grid">
+    <figure><img src="assets/login.png" alt="تسجيل الدخول"><figcaption>1. تسجيل الدخول.</figcaption></figure>
+    <figure><img src="assets/upload.png" alt="رفع ملف"><figcaption>2. رفع الملف وفحصه.</figcaption></figure>
+    <figure><img src="assets/results.png" alt="نتائج التحليل"><figcaption>3. مراجعة نتائج العملاء. نسبة 100% هنا تخص المثال المعروض، وليست نتيجة النموذج العامة.</figcaption></figure>
+    <figure><img src="assets/model.png" alt="مقاييس النموذج"><figcaption>4. عرض مقاييس النموذج.</figcaption></figure>
+  </div>
+  <h3>ما الذي يجعل الواجهة مفيدة؟</h3>
+  <ul>
+    <li>الخطوات مرتبة: دخول، رفع، ثم نتائج.</li>
+    <li>رسائل واضحة إذا كان الملف ناقصًا أو غير مناسب.</li>
+    <li>النتائج تساعد الموظف على ترتيب المتابعة، والقرار النهائي يبقى للموظف.</li>
+  </ul>
+  <div class="callout">عند العرض، اشرحوا ما يفعله المستخدم في كل شاشة، ولا تخلطوا بين شكل الواجهة ودقة النموذج.</div>
+</section>
+
+<section class="page">
+  <h2>3. كيف يعمل النظام وما البيانات المستخدمة؟</h2>
+  <p>كل جزء له وظيفة بسيطة، والملف ينتقل من شاشة المستخدم إلى النموذج ثم تعود النتيجة.</p>
+  <div class="flow">
+    <div><b>الواجهة</b><span>رفع الملف وعرض النتيجة</span></div><div>←</div>
+    <div><b>Laravel</b><span>يتحقق ويحفظ</span></div><div>←</div>
+    <div><b>Python</b><span>يشغل النموذج</span></div><div>←</div>
+    <div><b>XGBoost</b><span>يقدّر خطر المغادرة</span></div>
+  </div>
+  <table><thead><tr><th>المكوّن</th><th>المسؤولية</th></tr></thead><tbody>
+    <tr><td><span class="ltr">React + Vite</span></td><td>الشاشات والأزرار والرسوم.</td></tr>
+    <tr><td><span class="ltr">Laravel API</span></td><td>التحقق من المستخدم والملف، وحفظ النتائج.</td></tr>
+    <tr><td><span class="ltr">Python FastAPI</span></td><td>تجهيز البيانات وتشغيل نموذج التنبؤ.</td></tr>
+    <tr><td><span class="ltr">MySQL/MariaDB</span></td><td>حفظ معلومات النظام والنتائج.</td></tr>
+  </tbody></table>
+  <table><thead><tr><th>العنصر</th><th>القيمة المسجلة</th></tr></thead><tbody>
+    <tr><td>حجم ملف التدريب</td><td>7,043 عميلًا، و21 عمودًا.</td></tr>
+    <tr><td>الهدف</td><td>هل غادر العميل الخدمة أم استمر؟ (<span class="ltr">Churn</span>).</td></tr>
+    <tr><td>لم يغادروا</td><td>5,174 عميلًا.</td></tr>
+    <tr><td>غادروا</td><td>1,869 عميلًا، أي نحو 26.5%.</td></tr>
+    <tr><td>خصائص التدريب</td><td>18 خاصية؛ أصبحت 40 عمودًا رقميًا بعد التجهيز.</td></tr>
+  </tbody></table>
+  <p><b>الخصائص:</b> بيانات العميل، مدة الاشتراك، خدمات الهاتف والإنترنت والدعم، نوع العقد، الرسوم الشهرية، وطريقة الدفع.</p>
+  <p class="small"><b>أسماء الخصائص:</b> gender, SeniorCitizen, Partner, Dependents, tenure, PhoneService, MultipleLines, InternetService, OnlineSecurity, OnlineBackup, DeviceProtection, TechSupport, StreamingTV, StreamingMovies, Contract, PaperlessBilling, PaymentMethod, MonthlyCharges.</p>
+  <p><b>مهم:</b> لم نستخدم معرّف العميل (<span class="ltr">customerID</span>) ولا <span class="ltr">TotalCharges</span> في التدريب. ولا نحتاج إلى معرفة الإجابة الحقيقية عند التنبؤ بعميل جديد.</p>
+  <div class="callout">ملفات المشروع لا توضح من أين نُزّلت البيانات ولا ترخيصها. لا تنسبوها إلى جهة قبل توثيق المصدر.</div>
+</section>
+
+<section class="page">
+  <h2>4. كيف دُرّب نموذج التنبؤ؟</h2>
+  <p>المطلوب من النموذج أن يتوقع: هل سيترك العميل الخدمة أم سيستمر؟ في التدريب نعرف الإجابة السابقة، وبعد التدريب نستخدمه لتقدير عملاء جدد.</p>
+  <h3>خطوات العمل</h3>
+  <ol>
+    <li>قسّمنا البيانات عشوائيًا: 80% لتدريب النموذج و20% لاختباره، مع تثبيت التقسيم بالبذرة 42.</li>
+    <li>حوّلنا الإجابات والخصائص النصية إلى أرقام يفهمها النموذج.</li>
+    <li>استخدمنا <span class="ltr">SMOTE</span> لإضافة أمثلة تدريبية للفئة الأقل (المغادرين) داخل خط التدريب، ولم نطبقه على بيانات الاختبار.</li>
+    <li>درّبنا <span class="ltr">XGBoost</span> باستخدام 100 شجرة، وعمق أقصى 5، ومعدل تعلم 0.1.</li>
+    <li>حفظنا النموذج ليستخدمه الموقع عند رفع ملف جديد.</li>
+  </ol>
+  <h3>ما معنى XGBoost؟</h3>
+  <p>طريقة تعلم تستخدم مجموعة أشجار قرار. كل شجرة تحاول تحسين أخطاء الأشجار السابقة، ثم يعطي النموذج احتمالًا لمغادرة العميل.</p>
+  <h3>كيف يظهر الخطر؟</h3>
+  <p>أقل من 30%: منخفض. من 30% إلى أقل من 50%: متوسط. 50% فأكثر: مرتفع. هذه حدود عرض في الموقع، وليست يقينًا بأن العميل سيغادر.</p>
+  <div class="callout">النقاط التي يذكرها الموقع عن أسباب الخطر تقريبية؛ ليست إثباتًا لسبب المغادرة. وميزة SMOTE تحتاج مقارنة مستقبلية بطريقة تناسب الخصائص الفئوية.</div>
+</section>
+
+<section class="page">
+  <h2>5. نتائج النموذج: ماذا تعني الأرقام؟</h2>
+  <p>هذه النتائج محفوظة مع النموذج في المشروع، وهي من اختبار 1,409 سجلًا لم تدخل في التدريب.</p>
+  <div class="grid3">
+    <div class="metric-card"><small>صحة التدريب</small><div class="metric">82.91%</div></div>
+    <div class="metric-card"><small>صحة الاختبار</small><div class="metric">80.55%</div></div>
+    <div class="metric-card"><small>Precision · دقة إنذارات المغادرة</small><div class="metric">63.8%</div></div>
+    <div class="metric-card"><small>Recall · اكتشاف المغادرين</small><div class="metric">61.4%</div></div>
+    <div class="metric-card"><small>F1 · توازن المقياسين</small><div class="metric">62.6%</div></div>
+    <div class="metric-card"><small>ROC-AUC · تمييز الحالات</small><div class="metric">0.854</div></div>
+  </div>
+  <table><thead><tr><th>الواقع \ توقع النموذج</th><th>بقاء</th><th>مغادرة</th></tr></thead><tbody>
+    <tr><td>بقي فعلًا</td><td>906 — توقع صحيح</td><td>130 — إنذار خاطئ</td></tr>
+    <tr><td>غادر فعلًا</td><td>144 — لم يكتشفه النموذج</td><td>229 — توقع صحيح</td></tr>
+  </tbody></table>
+  <p>من أصل 373 عميلًا غادروا فعلًا، اكتشف النموذج 229، ولم يكتشف 144. وأعطى إنذار مغادرة لـ130 عميلًا لم يغادروا.</p>
+  <h3>شرح سريع للمقاييس</h3>
+  <ul>
+    <li><b>صحة الاختبار:</b> من كل العملاء، كم توقع النموذج حالتهم بشكل صحيح.</li>
+    <li><b>Precision:</b> من توقع النموذج أنهم سيغادرون، كم واحدًا غادر فعلًا.</li>
+    <li><b>Recall:</b> من الذين غادروا فعلًا، كم واحدًا استطاع النموذج اكتشافه.</li>
+    <li><b>F1:</b> رقم واحد يوازن بين Precision وRecall.</li>
+    <li><b>ROC-AUC:</b> يوضح قدرة النموذج على التفريق بين الفئتين؛ ليس نسبة صحة التوقعات.</li>
+  </ul>
+  <div class="callout">هذه نتيجة تقسيم واحد من الملف نفسه، وليست اختبارًا على شركة حقيقية. نسبة 100% الظاهرة في صفحة عميل واحد لا تعني أن دقة النموذج 100%.</div>
+</section>
+
+<section class="page">
+  <h2>6. دراسات سابقة مرتبطة بالمشروع — 6 أعمال</h2>
+  <p>هذه الدراسات تساعدنا على فهم الموضوع والطرق المستخدمة. الجمل التالية تشرح موضوع كل دراسة، ولا تنقل نتائج رقمية منها.</p>
+  <div class="work"><div class="work-title">[1] Hadden وآخرون (2007)</div><p>نظرة عامة على إدارة تسرب العملاء. تفيد في شرح المشكلة كجزء من متابعة العملاء، لا كرقم يصدره النموذج فقط.</p></div>
+  <div class="work"><div class="work-title">[2] Coussement وVan den Poel (2008)</div><p>توقع التسرب في خدمات الاشتراك باستخدام SVM واختيار إعداداته. يوضح أن طريقة إعداد النموذج مهمة.</p></div>
+  <div class="work"><div class="work-title">[3] Burez وVan den Poel (2009)</div><p>تتناول مشكلة قلة أمثلة العملاء المغادرين. ترتبط باستخدامنا SMOTE لمعالجة هذا الاختلال.</p></div>
+  <div class="work"><div class="work-title">[4] Tsai وLu (2009)</div><p>تدرس الشبكات العصبية لتوقع التسرب. تقدم طريقة مختلفة عن أشجار XGBoost المستخدمة في مشروعنا.</p></div>
+  <div class="work"><div class="work-title">[5] Huang وآخرون (2012)</div><p>تتناول توقع التسرب في قطاع الاتصالات، وهو المجال نفسه الذي يستهدفه مشروع رَصْد.</p></div>
+  <div class="work"><div class="work-title">[6] Verbeke وآخرون (2012)</div><p>تربط موضوع التسرب بالقيمة التجارية؛ أما مشروعنا فلم يقس الربح الناتج عن حملة فعلية.</p></div>
+</section>
+
+<section class="page">
+  <h2>7. ست دراسات أخرى مرتبطة بالمشروع</h2>
+  <div class="work"><div class="work-title">[7] Keramati وآخرون (2014)</div><p>تتناول استخدام طرق تعلم آلي لتوقع التسرب في الاتصالات.</p></div>
+  <div class="work"><div class="work-title">[8] Kim وآخرون (2014)</div><p>تدرس الاستفادة من معلومات شبكة العملاء في توقع التسرب؛ مشروعنا يعتمد على خصائص الاشتراك.</p></div>
+  <div class="work"><div class="work-title">[9] Vafeiadis وآخرون (2015)</div><p>موضوعها مقارنة طرق تعلم آلي مختلفة لتوقع التسرب.</p></div>
+  <div class="work"><div class="work-title">[10] Amin وآخرون (2016)</div><p>تقارن طرق زيادة أمثلة الفئة الأقل في بيانات التسرب، وهو مرتبط بموضوع SMOTE.</p></div>
+  <div class="work"><div class="work-title">[11] Ahmad وآخرون (2019)</div><p>تتناول توقع التسرب على منصة بيانات كبيرة.</p></div>
+  <div class="work"><div class="work-title">[12] Chen وGuestrin (2016)</div><p>المرجع الأساسي الذي يشرح خوارزمية XGBoost المستخدمة في مشروعنا.</p></div>
+  <div class="callout"><b>الخلاصة:</b> تركز الدراسات على توقع التسرب، أنواع النماذج، ومشكلة عدم توازن الفئات. ما يضيفه مشروعنا هو جمع التنبؤ مع موقع يعرض النتائج ويساعد على متابعة العملاء. لا نقول إن نموذجنا أفضل من الدراسات؛ لم نجرِ مقارنة بينها.</div>
+</section>
+
+<section class="page">
+  <h2>8. ماذا أنجزنا؟ وكيف نشرحه؟</h2>
+  <h3>مساهمات المشروع</h3>
+  <ul>
+    <li>بناء موقع عربي/إنجليزي للتعامل مع ملفات العملاء.</li>
+    <li>ربط رفع الملف وفحصه بنموذج يتوقع احتمال المغادرة.</li>
+    <li>عرض النتائج بطريقة تساعد الموظف على ترتيب المتابعة.</li>
+    <li>إضافة أدوات مثل البحث والمرشحات ومحاكاة الحملة.</li>
+  </ul>
+  <h3>ما الذي لم نثبته بعد؟</h3>
+  <ul>
+    <li>لم نختبر النموذج على بيانات شركة حقيقية أو بيانات جديدة مستقلة.</li>
+    <li>لم نقارن أداءه بخوارزميات أخرى في تجربة موحدة.</li>
+    <li>مصدر البيانات وترخيصها يحتاجان إلى توثيق.</li>
+  </ul>
+  <h3>كلام قصير للعرض</h3>
+  <div class="callout">«مشروعنا رَصْد يساعد فريق خدمة العملاء على ترتيب العملاء حسب احتمال ترك الخدمة. يرفع الموظف ملفًا، ويفحص الموقع البيانات، ثم يستخدم نموذج XGBoost ويعرض النتائج. حقق النموذج 80.55% صحة على الاختبار، واكتشف 61.4% من العملاء الذين غادروا. النتيجة مساعدة للموظف وليست ضمانًا، ونحتاج مستقبلًا إلى اختبار بيانات جديدة ومقارنة نماذج أخرى.»</div>
+  <h3>أسئلة متوقعة وإجابات بسيطة</h3>
+  <p><b>ماذا يتوقع النموذج؟</b> هل العميل قد يترك الخدمة أم يستمر، بناءً على بيانات اشتراكه.</p>
+  <p><b>ما معنى Recall 61.4%؟</b> اكتشف النموذج نحو 61 من كل 100 عميل غادر فعلًا في الاختبار.</p>
+  <p><b>هل 80.55% تعني أنه اكتشف 80 من كل 100 مغادر؟</b> لا؛ هذه صحة عامة. مقياس اكتشاف المغادرين هو Recall.</p>
+  <p><b>هل جربناه على شركة حقيقية؟</b> لا يوجد في المشروع اختبار على شركة؛ التقييم كان على جزء من ملف البيانات الموجود.</p>
+</section>
+
+<section class="page">
+  <h2>9. المراجع</h2>
+  <div class="ref">[1] J. Hadden, A. Tiwari, R. Roy, and D. Ruta, “Computer assisted customer churn management: State-of-the-art and future trends,” Computers &amp; Operations Research, vol. 34, no. 10, pp. 2902–2917, 2007. DOI: 10.1016/j.cor.2005.11.007.</div>
+  <div class="ref">[2] K. Coussement and D. Van den Poel, “Churn prediction in subscription services: An application of support vector machines while comparing two parameter-selection techniques,” Expert Systems with Applications, vol. 34, no. 1, pp. 313–327, 2008. DOI: 10.1016/j.eswa.2006.09.038.</div>
+  <div class="ref">[3] J. Burez and D. Van den Poel, “Handling class imbalance in customer churn prediction,” Expert Systems with Applications, vol. 36, no. 3, pp. 4626–4636, 2009. DOI: 10.1016/j.eswa.2008.05.027.</div>
+  <div class="ref">[4] C.-F. Tsai and Y.-H. Lu, “Customer churn prediction by hybrid neural networks,” Expert Systems with Applications, vol. 36, no. 10, pp. 12547–12553, 2009. DOI: 10.1016/j.eswa.2009.05.032.</div>
+  <div class="ref">[5] B. Huang, M. T. Kechadi, and B. Buckley, “Customer churn prediction in telecommunications,” Expert Systems with Applications, vol. 39, no. 1, pp. 1414–1425, 2012. DOI: 10.1016/j.eswa.2011.08.024.</div>
+  <div class="ref">[6] W. Verbeke, K. Dejaeger, D. Martens, J. Hur, and B. Baesens, “New insights into churn prediction in the telecommunication sector: A profit driven data mining approach,” European Journal of Operational Research, vol. 218, no. 1, pp. 211–229, 2012. DOI: 10.1016/j.ejor.2011.09.031.</div>
+  <div class="ref">[7] A. Keramati et al., “Improved churn prediction in telecommunication industry using data mining techniques,” Applied Soft Computing, vol. 24, pp. 994–1012, 2014. DOI: 10.1016/j.asoc.2014.08.041.</div>
+  <div class="ref">[8] K. Kim, C.-H. Jun, and J. Lee, “Improved churn prediction in telecommunication industry by analyzing a large network,” Expert Systems with Applications, vol. 41, no. 15, pp. 6575–6584, 2014. DOI: 10.1016/j.eswa.2014.05.014.</div>
+  <div class="ref">[9] T. Vafeiadis, K. I. Diamantaras, G. Sarigiannidis, and K. Ch. Chatzisavvas, “A comparison of machine learning techniques for customer churn prediction,” Simulation Modelling Practice and Theory, vol. 55, pp. 1–9, 2015. DOI: 10.1016/j.simpat.2015.03.003.</div>
+  <div class="ref">[10] A. Amin et al., “Comparing Oversampling Techniques to Handle the Class Imbalance Problem: A Customer Churn Prediction Case Study,” IEEE Access, vol. 4, pp. 7940–7957, 2016. DOI: 10.1109/ACCESS.2016.2619719.</div>
+  <div class="ref">[11] A. Ahmad, A. Jafar, and K. Aljoumaa, “Customer churn prediction in telecom using machine learning in big data platform,” Journal of Big Data, vol. 6, Art. 28, 2019. DOI: 10.1186/s40537-019-0191-6.</div>
+  <div class="ref">[12] T. Chen and C. Guestrin, “XGBoost: A Scalable Tree Boosting System,” Proceedings of the 22nd ACM SIGKDD International Conference on Knowledge Discovery and Data Mining, pp. 785–794, 2016. DOI: 10.1145/2939672.2939785.</div>
+  <div class="callout">المراجع الاثنا عشر مرتبطة بموضوع المشروع. لا تنسب نتيجة محددة لأي دراسة إلا بعد قراءة ملخصها أو نصها.</div>
+</section>
+</body>
+</html>

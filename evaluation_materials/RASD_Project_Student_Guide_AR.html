@@ -1,0 +1,661 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>دليل فهم المشروع والاستعداد للمناقشة | رَصْد</title>
+<style>
+@font-face{font-family:Tajawal;src:url("assets/Tajawal-Regular.ttf") format("truetype");font-weight:400}
+@font-face{font-family:Tajawal;src:url("assets/Tajawal-Bold.ttf") format("truetype");font-weight:700}
+:root{--purple:#5b2c91;--lav:#f2eaf8;--pale:#faf7fc;--ink:#292333;--muted:#706879;--line:#ddd2e8;--amber:#8b5a16;--green:#256c55}
+*{box-sizing:border-box}
+@page{size:A4;margin:14mm 15mm 19mm;@bottom-left{content:counter(page);font:8pt Arial;color:#706879}@bottom-right{content:"رَصْد | دليل فهم المشروع";font:8pt Tajawal;color:#706879}}
+body{margin:0;color:var(--ink);font:10pt/1.55 Tajawal,Arial,sans-serif;direction:rtl}
+section.page{break-after:page;min-height:258mm;position:relative}
+section.page:last-child{break-after:auto}
+h1,h2,h3,h4,p{margin:0}
+h1{font-size:27pt;color:var(--purple);line-height:1.35}
+h2{font-size:15pt;color:var(--purple);border-right:4px solid var(--purple);background:var(--lav);padding:6px 10px;margin:0 0 11px}
+h3{font-size:11.5pt;color:var(--purple);margin:10px 0 4px}
+h4{font-size:10pt;color:var(--purple);margin:7px 0 2px}
+p{margin:0 0 7px}
+ul,ol{margin:5px 0 9px;padding-right:22px}
+li{margin:3px 0}
+table{width:100%;border-collapse:collapse;margin:8px 0;font-size:9pt}
+th{background:var(--purple);color:white;text-align:right}
+th,td{border:1px solid var(--line);padding:6px;vertical-align:top}
+tbody tr:nth-child(even){background:var(--pale)}
+a{color:var(--purple);text-decoration:none}
+.ltr{direction:ltr;unicode-bidi:isolate;display:inline-block;font-family:Arial,sans-serif}
+.eyebrow{color:#8e44ad;font-weight:700}
+.subtitle{font-size:14pt;margin:8px 0}
+.muted{color:var(--muted)}
+.small{font-size:8.5pt}
+.callout{border:1px solid #f2d9ae;background:#fff5e5;color:#795013;border-radius:7px;padding:8px 10px;margin:8px 0}
+.good{border:1px solid #cfe5db;background:#f0f8f4;color:#275c47;border-radius:7px;padding:8px 10px;margin:8px 0}
+.card{border:1px solid var(--line);border-radius:8px;background:var(--pale);padding:9px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.flow{display:flex;align-items:stretch;gap:6px;margin:12px 0;direction:rtl}
+.flow .step{flex:1;background:var(--lav);border:1px solid var(--line);border-radius:7px;padding:8px;text-align:center}
+.flow b{display:block;color:var(--purple)}
+.flow .arrow{align-self:center;color:var(--purple);font-weight:bold}
+.figure-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+figure{margin:5px 0;text-align:center;break-inside:avoid}
+figure img{max-width:100%;max-height:88mm;object-fit:contain;border:1px solid var(--line);border-radius:5px}
+.figure-grid img{height:56mm;width:100%;object-fit:contain}
+figcaption{color:var(--muted);font-size:8.5pt;margin-top:3px}
+.tech-card,.qa,.term{break-inside:avoid;border:1px solid var(--line);border-radius:7px;padding:8px 10px;margin:7px 0;background:#fff}
+.qa,.term{padding:6px 8px;margin:4px 0}
+.qa p,.term p{margin-bottom:3px}
+.tech-card h3,.qa h3,.term h3{margin:0 0 4px}
+.tag{display:inline-block;background:var(--lav);color:var(--purple);border-radius:10px;padding:1px 7px;margin:0 2px;font-size:8pt}
+.metric{font-size:16pt;font-weight:bold;color:var(--purple);direction:ltr;text-align:center}
+.metric-card{text-align:center;border:1px solid var(--line);border-radius:8px;padding:7px;background:var(--pale)}
+.metric-card small{display:block;color:var(--muted)}
+.bar{height:10px;border-radius:6px;background:#eee;overflow:hidden;margin:5px 0}
+.bar span{display:block;height:100%;background:var(--purple)}
+.toc{display:grid;grid-template-columns:1fr 1fr;gap:7px}
+.toc div{display:flex;justify-content:space-between;gap:8px;border-bottom:1px solid var(--line);padding:5px}
+.cover{padding-top:20mm}
+.cover-image{margin-top:11mm}
+.cover-image img{max-height:83mm}
+.meta{margin-top:11mm;color:var(--muted)}
+.citation{direction:ltr;unicode-bidi:isolate;text-align:left;font:8.5pt/1.45 Arial,sans-serif;overflow-wrap:anywhere;margin:0 0 7px}
+.work{border-right:3px solid var(--line);padding:3px 9px;margin:8px 0}
+.work-title{font-weight:bold;color:var(--purple)}
+.no-break{break-inside:avoid}
+@media screen{body{background:#eee}.page{background:white;width:210mm;margin:10mm auto;padding:14mm 15mm 19mm;box-shadow:0 2px 14px #0002}}
+</style>
+</head>
+<body>
+<section class="page cover">
+  <div class="eyebrow">دليل تعليمي للطلاب</div>
+  <h1>دليل فهم المشروع<br>والاستعداد للمناقشة</h1>
+  <p class="subtitle">رَصْد <span class="ltr">| RASD</span></p>
+  <p>شرح عملي وتقني لموقع التنبؤ بتسرب العملاء: من رفع البيانات، مرورًا بتدريب النموذج، حتى عرض النتائج ومناقشتها.</p>
+  <figure class="cover-image"><img src="assets/model.png" alt="واجهة مقاييس نموذج رصد"></figure>
+  <p class="meta">أسماء الفريق: ____________________　 الجامعة/المقرر: ____________________</p>
+  <p>المعيدة/المشرف: ____________________　 التاريخ: ____________________</p>
+  <div class="good">هذا الدليل مبني على الملفات والشيفرة المتاحة. ما لا تثبته ملفات المشروع موضح بوصفه معلومة غير موثقة، لا حقيقة مفترضة.</div>
+</section>
+
+<section class="page">
+  <h2>كيف تستخدم هذا الدليل؟</h2>
+  <p>اقرأ الفكرة ورحلة البيانات أولًا، ثم تعرّف على التقنيات، وبعدها افهم النموذج ونتائجه. استخدم قسم الأسئلة للتدرب على الشرح بصوتك، لا لحفظ الإجابات حرفيًا.</p>
+  <div class="toc">
+    <div>1. الفكرة والمستخدمون <span class="ltr">3</span></div><div>2. مكونات النظام ورحلة البيانات <span class="ltr">4</span></div>
+    <div>3. التقنيات والمكتبات ومواقعها <span class="ltr">5–9</span></div><div>4. الواجهة وتجربة المستخدم <span class="ltr">UI/UX · 10–12</span></div>
+    <div>5. بيانات النموذج وخصائصه <span class="ltr">13</span></div><div>6. تجهيز البيانات والتدريب <span class="ltr">14</span></div>
+    <div>7. الخوارزمية والتنبؤ <span class="ltr">15</span></div><div>8. النتائج والمقاييس <span class="ltr">16–17</span></div>
+    <div>9. مصطلحات البحث العلمي <span class="ltr">18</span></div><div>10. الدراسات السابقة <span class="ltr">19–20</span></div>
+    <div>11. المساهمات والحدود <span class="ltr">21–23</span></div><div>12. أسئلة المناقشة <span class="ltr">24–29</span></div>
+    <div>13. قاموس المصطلحات <span class="ltr">30–35</span></div><div>14. المراجع <span class="ltr">36–37</span></div>
+  </div>
+  <h3>علامات مهمة أثناء المذاكرة</h3>
+  <div class="grid">
+    <div class="good"><b>موجود في المشروع</b><br>معلومة تدعمها الشيفرة أو ملف البيانات أو الشاشة.</div>
+    <div class="callout"><b>غير موثق</b><br>لا تجيبوا عنه بالتخمين؛ اذكروا ما نعرفه وما يحتاج إلى توثيق.</div>
+  </div>
+  <p class="small muted">تُذكر أسماء الملفات لتعرف أين تجد المعلومة في المشروع. لا يحتوي هذا الدليل على كلمات مرور أو مفاتيح خدمة.</p>
+</section>
+
+<section class="page">
+  <h2>1. ما فكرة رَصْد؟</h2>
+  <h3>المشكلة ببساطة</h3>
+  <p>قد تلغي بعض الأسر اشتراكها في شركة اتصالات. وجود آلاف سجلات العملاء يجعل معرفة من يحتاج إلى متابعة أصعب من مراجعة كل سجل يدويًا. تسمى مغادرة العميل للخدمة <span class="ltr">Customer Churn</span> أو تسرب العملاء.</p>
+  <h3>ماذا يفعل المشروع؟</h3>
+  <p>رَصْد تطبيق ويب يقرأ ملفًا من بيانات العملاء، يمرره إلى نموذج تعلم آلة يقدّر احتمال المغادرة، ثم يعرض قائمة وملخصات لمساعدة فريق خدمة العملاء أو الاحتفاظ على ترتيب المتابعة. التنبؤ مساعدة للموظف، وليس قرارًا مؤكدًا ولا إجراءً تلقائيًا على العميل.</p>
+  <div class="flow">
+    <div class="step"><b>دخول</b>المستخدم</div><div class="arrow">←</div>
+    <div class="step"><b>رفع</b>ملف العملاء</div><div class="arrow">←</div>
+    <div class="step"><b>تحليل</b>النموذج</div><div class="arrow">←</div>
+    <div class="step"><b>مراجعة</b>النتائج</div><div class="arrow">←</div>
+    <div class="step"><b>متابعة</b>بقرار بشري</div>
+  </div>
+  <h3>من المستخدم المستهدف؟</h3>
+  <p>موظف أو مسؤول فريق خدمة العملاء/الاحتفاظ الذي يحتاج إلى رؤية مجموعة من العملاء وترتيب من يتواصل معهم أولًا. لا يحل النظام محل الموظف ولا يثبت أن العميل سيغادر.</p>
+  <h3>لماذا اختيرت الفكرة؟</h3>
+  <div class="callout">ملفات المشروع لا تسجل السبب التاريخي الذي جعل الفريق يختار الفكرة. يمكن شرح أهميتها العملية: ربط بيانات العملاء بتوقع يساعد على ترتيب المتابعة، لكن لا تنسبوا هذا التفسير إلى قرار موثق للفريق.</div>
+  <h3>ما الذي يقدمه رَصْد؟</h3>
+  <ul>
+    <li>واجهة للدخول ورفع ملف ومراجعة نتائج التحليل.</li>
+    <li>فحص للملف، وتوقع لكل عميل، ومستويات خطر وملخصات.</li>
+    <li>معاينة حملات ومتابعتها؛ الوضع الافتراضي تجريبي ولا يرسل رسالة. الإرسال الفعلي يتطلب تفعيل وضع live وإعداد SMTP أو Twilio، ولم نتحقق من إعداد مزوّد حقيقي في هذه الحزمة.</li>
+  </ul>
+</section>
+
+<section class="page">
+  <h2>2. مكونات النظام: من الشاشة إلى النموذج</h2>
+  <p>النظام مقسوم إلى واجهة، وخلفية لإدارة الطلبات، وخدمة Python للتنبؤ، وقاعدة بيانات. كل جزء يتولى وظيفة محددة.</p>
+  <div class="flow">
+    <div class="step"><b>المستخدم</b>ملف CSV/Excel</div><div class="arrow">←</div>
+    <div class="step"><b>React</b>الشاشة</div><div class="arrow">←</div>
+    <div class="step"><b>Laravel API</b>التحقق والحفظ</div><div class="arrow">←</div>
+    <div class="step"><b>FastAPI</b>تحضير الطلب</div><div class="arrow">←</div>
+    <div class="step"><b>XGBoost</b>تقدير النتيجة</div>
+  </div>
+  <table><thead><tr><th>المكوّن</th><th>وظيفته</th><th>ما يعيده/يحفظه</th></tr></thead><tbody>
+    <tr><td>الواجهة الأمامية <span class="ltr">Frontend</span></td><td>تسجيل الدخول، رفع الملف، التنقل، عرض الجداول والرسوم.</td><td>ترسل طلب المستخدم إلى واجهة API وتعرض الرد.</td></tr>
+    <tr><td>الخلفية <span class="ltr">Laravel API</span></td><td>تتحقق من المستخدم والمدخلات، تنسق طلب التنبؤ، وتحفظ بيانات النظام.</td><td>تتواصل مع خدمة AI وقاعدة البيانات.</td></tr>
+    <tr><td>خدمة التنبؤ <span class="ltr">FastAPI</span></td><td>تفحص الخصائص وتجهيزها وتشغّل ملف النموذج.</td><td>تعيد فئة التنبؤ واحتماله ومعلومات الخطر.</td></tr>
+    <tr><td>النموذج</td><td><span class="ltr">XGBoost</span> يقدّر احتمال مغادرة العميل من خصائصه.</td><td>احتمال/تصنيف، وليس سببًا مؤكدًا للمغادرة.</td></tr>
+    <tr><td>قاعدة البيانات</td><td>حفظ معلومات التطبيق ونتائج التحليلات وفق إعداد البيئة.</td><td>تستخدمها الخلفية؛ لا يتصل المتصفح بالنموذج مباشرة.</td></tr>
+  </tbody></table>
+  <h3>كيف تنتقل البيانات فعلًا؟</h3>
+  <ol>
+    <li>تختار الواجهة ملف CSV أو XLSX لا يتجاوز 15 ميغابايت، وترسله أولًا إلى <span class="ltr">/api/validate</span>.</li>
+    <li>بعد مراجعة التحقق، ترسله إلى <span class="ltr">/api/analyze</span>. يطبّق Laravel فحص نوع الملف وحجمه، ثم يرسله إلى خدمة AI برمز داخلي.</li>
+    <li>تفحص خدمة Python الأعمدة والقيم، تستبعد الصفوف ذات الأخطاء المانعة، وتشغّل النموذج على الصفوف الصالحة.</li>
+    <li>يعيد النموذج النتائج إلى Laravel، الذي يحفظ ملخص التحليل وصفوف العملاء، ثم يعيد معرّف التحليل إلى الواجهة. يمكن تشغيل إشعار آلي للعملاء ذوي الخطر المرتفع إذا فُعّل إعداد ذلك؛ الوضع الافتراضي للحملات تجريبي ولا يرسل.</li>
+    <li>تفتح الواجهة صفحة النتائج وتطلب ملخص التحليل وقائمة العملاء من Laravel.</li>
+  </ol>
+  <div class="callout"><b>الفكرة الأساسية:</b> الواجهة لا تدرب النموذج. التدريب يحدث في كود Python، أما خدمة التنبؤ فتستخدم النموذج المحفوظ عندما يرفع المستخدم ملفًا.</div>
+</section>
+
+<section class="page">
+  <h2>3. التقنيات الأساسية: ماذا تفعل في رَصْد؟</h2>
+  <p>هذه التقنيات مثبتة في بنية المشروع. شرح «لماذا» هنا يوضح وظيفتها وملاءمتها للمهمة؛ ملفات المشروع لا تحفظ دائمًا السبب التاريخي لاختيار كل تقنية.</p>
+  <div class="tech-card"><h3><span class="ltr">React</span> — واجهة المستخدم</h3><p><b>ما هي؟</b> مكتبة لبناء الشاشات من مكونات تفاعلية. <b>دورها:</b> صفحات الدخول والرفع والنتائج. <b>مثال:</b> عند تحديث نتائج تحليل، تتغير منطقة النتائج دون أن نبني صفحة ثابتة جديدة.</p><p class="small"><b>المكان:</b> مجلد <span class="ltr">frontend/src</span>. تتصل بخلفية Laravel عبر طلبات API.</p></div>
+  <div class="tech-card"><h3><span class="ltr">Vite</span> — أداة تطوير وبناء</h3><p><b>ما هي؟</b> أداة تشغيل وبناء للواجهة. <b>دورها:</b> تشغيل بيئة الواجهة أثناء التطوير وتجهيز ملفاتها للبناء. ليست جزءًا من منطق التنبؤ.</p><p class="small"><b>المكان:</b> إعدادات وسكربتات مجلد <span class="ltr">frontend</span>.</p></div>
+  <div class="tech-card"><h3><span class="ltr">Tailwind CSS</span> — تنسيق الواجهة</h3><p><b>ما هي؟</b> طريقة تنسيق باستخدام أصناف CSS صغيرة. <b>دورها:</b> ضبط المسافات والألوان والتخطيط لتظهر الشاشات متناسقة. <b>مثال:</b> تنسيق زر الرفع أو بطاقة مقياس النموذج.</p><p class="small"><b>المكان:</b> ملفات ومكونات الواجهة في <span class="ltr">frontend</span>.</p></div>
+  <div class="tech-card"><h3><span class="ltr">PHP + Laravel</span> — خلفية التطبيق</h3><p><b>ما هما؟</b> PHP لغة الخادم (المشروع يشترط 8.2 أو أحدث)، وLaravel 12 إطار عمل لبناء التطبيق وواجهات API. <b>دورهما:</b> استقبال طلبات المستخدم، والتحقق والتخزين والتنسيق مع خدمة التنبؤ.</p><p class="small"><b>المكان:</b> مجلد <span class="ltr">laravel-backend</span>. يرسل Laravel ملف المستخدم إلى خدمة Python بدل أن يرسل المتصفح طلبًا مباشرًا للنموذج.</p><p class="small">يدعم المشروع البريد عبر SMTP وطلبات SMS/WhatsApp إلى Twilio عند تفعيل وضع <span class="ltr">live</span> وإعداد القيم اللازمة؛ لم نتحقق من إعداد مزوّد حقيقي هنا.</p></div>
+</section>
+
+<section class="page">
+  <h2>تقنيات الخادم والذكاء الاصطناعي</h2>
+  <div class="tech-card"><h3><span class="ltr">Python</span> — لغة البيانات والنموذج</h3><p><b>ما هي؟</b> لغة برمجة. <b>دورها:</b> تجهيز بيانات التدريب وتشغيل نموذج التعلم الآلي وخدمة التنبؤ.</p><p class="small"><b>المكان:</b> مجلدا <span class="ltr">ai</span> و<span class="ltr">ai_service</span>. يستخدمها كود التدريب، ثم تستخدم الخدمة ملف النموذج المحفوظ.</p></div>
+  <div class="tech-card"><h3><span class="ltr">FastAPI</span> — واجهة خدمة Python</h3><p><b>ما هي؟</b> إطار لبناء خدمات HTTP في Python. <b>دورها:</b> استقبال طلب التنبؤ والتحقق من مدخلاته وإرجاع النتيجة.</p><p class="small"><b>المكان:</b> <span class="ltr">ai_service/app.py</span>. تستدعي منطق النموذج وتعيد ردًا إلى Laravel.</p></div>
+  <div class="tech-card"><h3><span class="ltr">XGBoost</span> — خوارزمية النموذج</h3><p><b>ما هي؟</b> خوارزمية أشجار قرار معززة. <b>دورها:</b> تصنيف احتمال بقاء العميل أو مغادرته. شرح عملها ونتائجها في قسم تعلم الآلة.</p><p class="small"><b>المكان:</b> تدريبها في <span class="ltr">ai/train.py</span>، وملفها المحفوظ في <span class="ltr">ai/model</span>.</p></div>
+  <div class="tech-card"><h3><span class="ltr">MySQL / MariaDB</span> — قاعدة البيانات</h3><p><b>ما هي؟</b> قواعد بيانات علائقية. <b>دورها:</b> حفظ معلومات التطبيق ونتائج التحليلات التي تديرها الخلفية.</p><p class="small"><b>المكان:</b> إعداد اتصال Laravel ومخططات الجداول في مجلد قاعدة البيانات. نوع قاعدة البيانات الفعلي يعتمد على إعداد البيئة.</p></div>
+  <div class="callout">في الصفحات التالية نوضح المكتبات المباشرة التي يستوردها الكود فعلًا. لن نعدّ كل اعتماد داخلي يجلبه مدير الحزم تقنية يستخدمها التطبيق مباشرة.</div>
+</section>
+
+<section class="page">
+  <h2>أين نجد أجزاء المشروع في الملفات؟</h2>
+  <table><thead><tr><th>المسار</th><th>ماذا نجد فيه؟</th><th>علاقته بالنظام</th></tr></thead><tbody>
+    <tr><td><span class="ltr">frontend/src</span></td><td>صفحات ومكونات الواجهة وإدارة تفاعل المستخدم.</td><td>رفع البيانات وعرض النتائج.</td></tr>
+    <tr><td><span class="ltr">laravel-backend/routes/api.php</span></td><td>تعريف مسارات API.</td><td>نقطة دخول الطلبات إلى خلفية Laravel.</td></tr>
+    <tr><td><span class="ltr">laravel-backend/database/migrations</span></td><td>تغييرات/تعريف جداول قاعدة البيانات.</td><td>بنية التخزين التي تستخدمها الخلفية.</td></tr>
+    <tr><td><span class="ltr">ai/train.py</span></td><td>كود تدريب النموذج وحفظه.</td><td>إنشاء النموذج والمقاييس المحفوظة.</td></tr>
+    <tr><td><span class="ltr">ai/core/</span></td><td>منطق تجهيز البيانات والتنبؤ ومخطط الخصائص.</td><td>توحيد طريقة التدريب والتنبؤ.</td></tr>
+    <tr><td><span class="ltr">ai_service/app.py</span></td><td>خدمة طلبات التنبؤ باستخدام Python.</td><td>تستقبل الطلب وتستدعي منطق النموذج.</td></tr>
+    <tr><td><span class="ltr">ai/model/</span></td><td>النموذج المحفوظ ومقاييسه.</td><td>يُحمّل عند الحاجة إلى تنفيذ التنبؤ.</td></tr>
+    <tr><td><span class="ltr">data/telco_original.csv</span></td><td>مجموعة البيانات المستخدمة في التدريب.</td><td>مصدر صفوف التدريب والاختبار.</td></tr>
+  </tbody></table>
+  <div class="good">طريقة مذاكرة عملية: افتح ملف الصفحة الذي تعرضه، ثم تتبع طلبها إلى مسار Laravel وخدمة AI. لا تكتفِ باسم تقنية؛ اشرح الدور الذي تؤديه في هذا المسار.</div>
+</section>
+
+<section class="page">
+  <h2>مكتبات الواجهة: كيف تتعاون؟</h2>
+  <p>الأسماء التالية مستخدمة مباشرة في ملفات الواجهة، وليست مجرد اعتماديات داخلية. الهدف من كل مكتبة هنا شرح دورها داخل رَصْد، لا سرد قائمة حفظ.</p>
+  <table><thead><tr><th>المكتبة</th><th>وظيفتها في المشروع</th><th>مثال من التنفيذ</th></tr></thead><tbody>
+    <tr><td><span class="ltr">React Router DOM</span></td><td>تنظيم الانتقال بين صفحات التطبيق وحماية الصفحات التي تحتاج دخولًا أو تحليلًا.</td><td>المسارات <span class="ltr">/login</span> و<span class="ltr">/check</span> و<span class="ltr">/results/:id</span> في <span class="ltr">app/router.tsx</span>.</td></tr>
+    <tr><td><span class="ltr">TanStack React Query</span></td><td>إدارة طلبات البيانات وحالة التحميل والتحديث والتخزين المؤقت.</td><td>طلب التحقق من الملف، ثم إرسال التحليل وتحديث قائمة التحليلات.</td></tr>
+    <tr><td><span class="ltr">i18next + react-i18next</span></td><td>عرض النصوص بلغتين وربط قاموس الترجمة بمكونات React.</td><td>تغيير نصوص صفحة الرفع والتنقل حسب اللغة المختارة.</td></tr>
+    <tr><td><span class="ltr">Recharts</span></td><td>رسم بيانات النتائج بصريًا.</td><td>مخطط مستويات الخطر وتوزيع العملاء بحسب العقد.</td></tr>
+    <tr><td><span class="ltr">Radix UI Dialog / Popover</span></td><td>عناصر تفاعلية جاهزة للنافذة المنبثقة والقوائم الصغيرة.</td><td>درج تفاصيل العميل والنوافذ/التلميحات في صفحات النتائج والمقاييس.</td></tr>
+    <tr><td><span class="ltr">Lucide React</span></td><td>توفير أيقونات الواجهة.</td><td>أيقونات شريط التنقل والأزرار وحالات الواجهة.</td></tr>
+  </tbody></table>
+  <h3>كيف تتصل الواجهة بالخلفية؟</h3>
+  <p>تستخدم الواجهة <span class="ltr">fetch</span> المدمجة في المتصفح عبر غلاف محلي اسمه <span class="ltr">apiClient</span>. مثال: يرسل <span class="ltr">validateFile</span> الملف إلى <span class="ltr">/api/validate</span> كـ<span class="ltr">FormData</span>، ثم تستعمل الصفحة ردّ Laravel لعرض حالة التحقق.</p>
+  <p class="small">للبناء والاختبار، يعرّف المشروع <span class="ltr">TypeScript</span> و<span class="ltr">Vite</span> و<span class="ltr">Tailwind CSS</span>، مع <span class="ltr">Vitest</span> لاختبارات الوحدات و<span class="ltr">Playwright</span> لاختبارات المتصفح. هذه أدوات تطوير وليست مكتبات تنبؤ.</p>
+  <div class="callout">التنسيق المرئي يستخدم <span class="ltr">Tailwind CSS</span> وأصنافًا محلية. ويستخدم البناء <span class="ltr">TypeScript</span> و<span class="ltr">Vite</span>؛ هذه أدوات تطوير وتجميع وليست خوارزميات تعلم آلة.</div>
+</section>
+
+<section class="page">
+  <h2>مكتبات Python والخادم: من الملف إلى التوقع</h2>
+  <table><thead><tr><th>التقنية</th><th>ما وظيفتها هنا؟</th><th>مثال/علاقة المكونات</th></tr></thead><tbody>
+    <tr><td><span class="ltr">pandas</span></td><td>قراءة ملفات CSV وExcel وتمثيل سجلات العملاء في جداول.</td><td>تقرأ البيانات وتحدد أعمدة الخصائص قبل التنبؤ.</td></tr>
+    <tr><td><span class="ltr">NumPy</span></td><td>عمليات رقمية على المصفوفات.</td><td>تُستخدم مع تجهيز الخصائص وحساب ملخصات النموذج.</td></tr>
+    <tr><td><span class="ltr">scikit-learn</span></td><td>أدوات تقسيم البيانات والترميز وحساب المقاييس.</td><td><span class="ltr">train_test_split</span> و<span class="ltr">LabelEncoder</span> ومقاييس مثل Precision وRecall.</td></tr>
+    <tr><td><span class="ltr">imbalanced-learn</span></td><td>أدوات لمعالجة عدم توازن فئات التدريب.</td><td>يوضع <span class="ltr">SMOTE</span> و<span class="ltr">Pipeline</span> في خط التدريب.</td></tr>
+    <tr><td><span class="ltr">XGBoost</span></td><td>بناء مصنف الأشجار المعززة المستخدم في المشروع.</td><td><span class="ltr">XGBClassifier</span> يتعلم من الخصائص المجهزة ويعيد احتمال الفئة.</td></tr>
+    <tr><td><span class="ltr">joblib</span></td><td>حفظ واستعادة كائنات Python المتعلمة.</td><td>يحفظ خط التجهيز والنموذج والمقاييس في <span class="ltr">ai/model/model.joblib</span>.</td></tr>
+    <tr><td><span class="ltr">FastAPI + Uvicorn</span></td><td>FastAPI يعرّف نقاط خدمة HTTP؛ Uvicorn يشغّل التطبيق.</td><td><span class="ltr">ai_service/app.py</span> يستقبل الملف ثم يستدعي منطق <span class="ltr">ai/core/ml.py</span>.</td></tr>
+    <tr><td><span class="ltr">openpyxl + python-multipart</span></td><td>مساندة قراءة Excel واستقبال الملفات المرفوعة.</td><td>تحتاجهما مسارات <span class="ltr">read_excel</span> و<span class="ltr">UploadFile</span>.</td></tr>
+  </tbody></table>
+  <p class="small">الإصدارات المثبتة في <span class="ltr">ai_service/requirements.txt</span> تشمل: <span class="ltr">FastAPI 0.165.0</span>، <span class="ltr">pandas 3.1.1</span>، <span class="ltr">scikit-learn 1.6.1</span>، <span class="ltr">imbalanced-learn 0.14.2</span>، و<span class="ltr">XGBoost 3.4.1</span>. يشغّل ملف Docker خدمة FastAPI بأمر Uvicorn.</p>
+  <div class="callout">في الخادم، يقبل مسار Laravel نوع CSV وXLSX، ويقرأ منطق Python CSV وXLSX/XLSM. لذلك لا تعدوا بدعم XLS أو TXT قبل اختبار المسار الكامل؛ التوثيق الآمن هنا هو CSV وXLSX.</div>
+</section>
+
+<section class="page">
+  <h2>4. واجهات المشروع الفعلية</h2>
+  <p>هذه لقطات من التطبيق، وتوضح شكل الواجهة. الصور لا تثبت وحدها أن كل خدمة خارجية تعمل أو أن نتيجة عميل واحد تمثل أداء النموذج.</p>
+  <div class="figure-grid">
+    <figure><img src="assets/login.png" alt="واجهة تسجيل الدخول"><figcaption>شاشة تسجيل الدخول.</figcaption></figure>
+    <figure><img src="assets/upload.png" alt="واجهة رفع البيانات"><figcaption>شاشة رفع ملف العملاء وبدء التحقق.</figcaption></figure>
+    <figure><img src="assets/results.png" alt="واجهة النتائج"><figcaption>واجهة ملخص/نتيجة التحليل؛ المثال لعميل ولا يمثل مقياس النموذج.</figcaption></figure>
+    <figure><img src="assets/model.png" alt="واجهة مقاييس النموذج"><figcaption>واجهة المقاييس ومصفوفة الالتباس.</figcaption></figure>
+  </div>
+</section>
+
+<section class="page">
+  <h2>وظيفة كل شاشة في رحلة المستخدم</h2>
+  <table><thead><tr><th>الشاشة</th><th>وظيفتها</th></tr></thead><tbody>
+    <tr><td>تسجيل الدخول <span class="ltr">/login</span></td><td>تسجيل المستخدم والتحقق من صلاحية دخوله.</td></tr>
+    <tr><td>رفع البيانات <span class="ltr">/</span></td><td>اختيار ملف العملاء والانتقال إلى التحقق.</td></tr>
+    <tr><td>التحقق <span class="ltr">/check</span></td><td>عرض الأعمدة والمشكلات قبل بدء التحليل.</td></tr>
+    <tr><td>النتائج <span class="ltr">/results/:id</span></td><td>ملخص التحليل، الرسوم، قائمة العملاء، المرشحات وتفاصيل العميل.</td></tr>
+    <tr><td>محاكاة العتبة <span class="ltr">/results/:id/simulate</span></td><td>تجربة حدود مختلفة ومشاهدة أثرها على عدد العملاء المختارين والتكلفة التقديرية.</td></tr>
+    <tr><td>إنشاء حملة <span class="ltr">/campaign</span></td><td>تحديد الجمهور والقناة والعرض، معاينة الرسالة، ثم طلب الإرسال وفق الإعداد.</td></tr>
+    <tr><td>التحليلات <span class="ltr">/analyses</span></td><td>استعراض التحليلات السابقة.</td></tr>
+    <tr><td>سجل الحملات <span class="ltr">/campaigns</span></td><td>استعراض الحملات وحالة الرسائل المسجلة.</td></tr>
+    <tr><td>صفحة النموذج <span class="ltr">/model</span></td><td>عرض المقاييس ومصفوفة الالتباس والعوامل المجمعة.</td></tr>
+    <tr><td>الإعدادات <span class="ltr">/settings</span></td><td>إعدادات الحساب وخدمة البريد SMTP.</td></tr>
+  </tbody></table>
+  <div class="callout">التحقق يميز بين أخطاء تمنع تحليل صف وبين تحذيرات اتصال. الأعمدة المطلوبة تشمل <span class="ltr">customerID</span> كمعرّف وخصائص النموذج؛ أما <span class="ltr">PhoneNumber</span> و<span class="ltr">Email</span> فحقول اختيارية للاتصال، وليستا من خصائص التدريب.</div>
+</section>
+
+<section class="page">
+  <h2>UI مقابل UX: ما الذي نعرضه في المناقشة؟</h2>
+  <div class="grid">
+    <div class="card"><h3>UI — واجهة المستخدم</h3><p>الشكل والعناصر: قوائم التنقل، أزرار الدخول والرفع، البطاقات، الجداول والرسوم. في رَصْد، يستطيع المشاهد رؤية الخطوات وتدرج النتائج.</p></div>
+    <div class="card"><h3>UX — تجربة المستخدم</h3><p>هل يستطيع المستخدم إنجاز المهمة بسهولة؟ ننظر إلى وضوح الخطوات ورسائل الملف غير الصحيح وسهولة فهم مستوى الخطر.</p></div>
+  </div>
+  <h3>رحلة الاستخدام التي يمكن شرحها</h3>
+  <ol>
+    <li>تسجيل الدخول إلى الواجهة.</li>
+    <li>اختيار صفحة رفع البيانات وتحديد الملف.</li>
+    <li>فحص الأعمدة والقيم ثم إرسال الطلب للتحليل.</li>
+    <li>مراجعة ملخص الملف وقائمة العملاء والمقاييس.</li>
+    <li>استخدام أدوات المتابعة إن كانت مهيأة، مع بقاء قرار التواصل للموظف.</li>
+  </ol>
+  <div class="grid">
+    <div class="card"><b>Wireframe — مخطط أولي</b><br>رسم لترتيب العناصر قبل بناء الشاشة، مثل مكان زر الرفع وجدول النتائج. لا يوجد ملف Wireframe ضمن المواد التي راجعناها.</div>
+    <div class="card"><b>Prototype — نموذج تفاعلي أولي</b><br>تصميم قابل للنقر لتجربة المسارات قبل البرمجة. لا يوجد ملف Figma يثبت استخدامه لهذا المشروع.</div>
+  </div>
+  <p>الفكرة التصميمية الظاهرة هي استعمال البنفسجي لإبراز العناوين والأزرار، والخلفية الفاتحة لتوضيح المحتوى. تظهر اللقطات خط Tajawal العربي. هذا تفسير لملاءمة الألوان والخط للقراءة، وليس توثيقًا لقرار التصميم الأصلي.</p>
+  <p>ألوان متباينة وعناوين واضحة تساعد على التمييز بين الخطوات والمقاييس. وللتأكد من سهولة UX نحتاج تجربة منظمة مع مستخدمين، لا الاكتفاء بصورة الشاشة.</p>
+</section>
+
+<section class="page">
+  <h2>5. بيانات النموذج: ما الذي يتعلم منه؟</h2>
+  <h3>Dataset وFeatures وLabel</h3>
+  <p><b>Dataset</b> هي مجموعة السجلات المستخدمة لتدريب النموذج واختباره. كل صف يمثل عميلًا، وكل عمود يصف خاصية من بياناته أو الإجابة التي نريد توقعها.</p>
+  <ul>
+    <li><b>Feature (خاصية):</b> معلومة يدخلها النموذج، مثل مدة الاشتراك أو نوع العقد.</li>
+    <li><b>Label/Target (الهدف):</b> الإجابة التي يتعلم توقعها. عندنا هي <span class="ltr">Churn</span>: هل غادر العميل <span class="ltr">Yes</span> أم بقي <span class="ltr">No</span>.</li>
+    <li><b>Dataset المشروع:</b> الملف <span class="ltr">data/telco_original.csv</span>، ويحتوي 7,043 صفًا و21 عمودًا.</li>
+  </ul>
+  <table><thead><tr><th>حالة الهدف</th><th>عدد العملاء</th><th>النسبة التقريبية</th></tr></thead><tbody>
+    <tr><td>لم يغادروا (<span class="ltr">No</span>)</td><td>5,174</td><td>73.5%</td></tr>
+    <tr><td>غادروا (<span class="ltr">Yes</span>)</td><td>1,869</td><td>26.5%</td></tr>
+  </tbody></table>
+  <h3>أمثلة الخصائص الـ18</h3>
+  <p>تشمل معلومات العميل، مدة الاشتراك، خدمات الهاتف والإنترنت والحماية والدعم، نوع العقد، الدفع والرسوم. الأسماء الأصلية التي تظهر في البيانات:</p>
+  <p class="small"><span class="ltr">gender, SeniorCitizen, Partner, Dependents, tenure, PhoneService, MultipleLines, InternetService, OnlineSecurity, OnlineBackup, DeviceProtection, TechSupport, StreamingTV, StreamingMovies, Contract, PaperlessBilling, PaymentMethod, MonthlyCharges</span></p>
+  <div class="callout"><b>معلومة ناقصة:</b> المستودع لا يوثق رابط تنزيل البيانات الأصلي أو ترخيصها. لذلك لا ننسبها إلى IBM أو Kaggle أو جهة أخرى دون دليل في ملفات الفريق.</div>
+  <p class="small">في ملف الرفع يبقى <span class="ltr">customerID</span> مطلوبًا لتمييز سجل العميل وحفظه، لكنه لا يدخل إلى النموذج كخاصية تدريب. كذلك لا يحتاج ملف التوقع إلى عمود <span class="ltr">Churn</span> أو <span class="ltr">TotalCharges</span>. الكود يستبعد <span class="ltr">TotalCharges</span> من التدريب، لكن ملفات المشروع لا توثق سبب هذا الاختيار.</p>
+</section>
+
+<section class="page">
+  <h2>6. تجهيز البيانات وتدريب النموذج</h2>
+  <h3>ما معنى Data Preprocessing؟</h3>
+  <p>هو تجهيز البيانات قبل أن يتعلم منها النموذج: التأكد من الأعمدة، وتحويل القيم النصية إلى أرقام، وترتيب الخصائص بنفس الطريقة في التدريب والتنبؤ.</p>
+  <h3>الخطوات الموجودة في كود المشروع</h3>
+  <ol>
+    <li>فصل <span class="ltr">Churn</span> كهدف، وعدم إدخال <span class="ltr">customerID</span> و<span class="ltr">TotalCharges</span> ضمن خصائص التدريب.</li>
+    <li>تقسيم البيانات الخام عشوائيًا إلى 80% تدريب (5,634 صفًا) و20% اختبار (1,409 صفوف)، باستخدام <span class="ltr">random_state=42</span>.</li>
+    <li>تعلم ترميز الهدف وتجهيز الخصائص من بيانات التدريب؛ ترمّز بعض الفئات وتحوّل بقية الفئات إلى أعمدة رقمية، فينتج 40 عمودًا.</li>
+    <li>تطبيق <span class="ltr">SMOTE</span> داخل خط التدريب فقط لزيادة أمثلة فئة المغادرين.</li>
+    <li>تدريب مصنف <span class="ltr">XGBClassifier</span> وحفظ خط التجهيز والنموذج لاستخدامه لاحقًا.</li>
+  </ol>
+  <div class="good">ترتيب مهم: تقسيم التدريب والاختبار يحدث قبل أن يتعلم محوّل الخصائص القيم والأعمدة؛ ثم يتعلم خط المعالجة من التدريب فقط، ويُستخدم كما هو عند الاختبار والتنبؤ.</div>
+  <h3>Training مقابل Testing</h3>
+  <div class="grid">
+    <div class="card"><b>Training — التدريب</b><br>الجزء الذي يرى فيه النموذج الخصائص والإجابة الحقيقية ليتعلم الأنماط. في هذا المشروع: 5,634 سجلًا.</div>
+    <div class="card"><b>Testing — الاختبار</b><br>جزء لم يستخدمه التدريب، ونقيس عليه التوقعات. في هذا المشروع: 1,409 سجلًا من الملف نفسه.</div>
+  </div>
+  <div class="good"><b>لماذا SMOTE على التدريب فقط؟</b> حتى لا يرى النموذج أمثلة مصطنعة أو معلومات من الاختبار أثناء التعلم؛ إدخال الاختبار في التدريب يجعل التقييم غير عادل.</div>
+  <div class="callout"><b>حدّ مهم:</b> الانقسام عشوائي واحد، والكود لا يثبت نسبة الفئات باستخدام <span class="ltr">stratify</span>. لذلك النتيجة ليست تحققًا زمنيًا أو اختبارًا خارجيًا.</div>
+</section>
+
+<section class="page">
+  <h2>7. كيف يعمل XGBoost داخل المشروع؟</h2>
+  <h3>ما هو النموذج؟</h3>
+  <p><span class="ltr">XGBoost</span> خوارزمية تعلم إشرافي تعتمد على أشجار قرار صغيرة. تبني الأشجار على التتابع؛ تحاول الشجرة الجديدة تصحيح أخطاء ما سبقها، ثم يجمع النموذج إسهام الأشجار ليعطي احتمالًا لكل فئة.</p>
+  <div class="flow">
+    <div class="step"><b>خصائص العميل</b>العقد، المدة، الرسوم...</div><div class="arrow">←</div>
+    <div class="step"><b>أشجار قرار</b>تقسيمات متتابعة</div><div class="arrow">←</div>
+    <div class="step"><b>تحسين الأخطاء</b>كل شجرة تضيف تصحيحًا</div><div class="arrow">←</div>
+    <div class="step"><b>احتمال</b>بقاء أو مغادرة</div>
+  </div>
+  <table><thead><tr><th>الإعداد الظاهر في التدريب</th><th>القيمة</th><th>المعنى المبسط</th></tr></thead><tbody>
+    <tr><td><span class="ltr">n_estimators</span></td><td>100</td><td>عدد الأشجار التي يبنيها النموذج.</td></tr>
+    <tr><td><span class="ltr">max_depth</span></td><td>5</td><td>أقصى عمق للشجرة.</td></tr>
+    <tr><td><span class="ltr">learning_rate</span></td><td>0.1</td><td>حجم مساهمة كل خطوة جديدة في التحسين.</td></tr>
+    <tr><td><span class="ltr">random_state</span></td><td>42</td><td>لإعادة التدريب بنتيجة قابلة للتكرار قدر الإمكان.</td></tr>
+  </tbody></table>
+  <h3>لماذا اخترنا XGBoost؟</h3>
+  <p>المؤكد في ملفات المشروع أن هذا هو النموذج الذي درّبناه واستخدمناه. هو مناسب للتعامل مع جداول خصائص العملاء، لكن لا توجد في المشروع مقارنة موحدة تثبت أنه أفضل من نماذج أخرى أو أن الفريق اختاره بسبب تجربة مقارنة.</p>
+  <h3>من ملف جديد إلى درجة خطر</h3>
+  <p>خدمة التنبؤ تجهز خصائص كل عميل كما جُهزت بيانات التدريب، ثم تستخدم النموذج المحفوظ لإرجاع احتمال المغادرة. يعرض التطبيق مستوى خطر منخفضًا إذا كان أقل من 30%، ومتوسطًا من 30% إلى أقل من 50%، ومرتفعًا عند 50% فأكثر.</p>
+  <div class="callout">الحدود السابقة لتقسيم المخاطر داخل الواجهة. الدرجة احتمال مقدّر وليست وعدًا بأن العميل سيغادر.</div>
+</section>
+
+<section class="page">
+  <h2>8. نتائج النموذج وقراءتها</h2>
+  <p>هذه هي المقاييس المحفوظة للنموذج، على اختبار من 1,409 سجلات.</p>
+  <div class="grid3">
+    <div class="metric-card"><small>صحة التدريب</small><div class="metric">82.91%</div></div>
+    <div class="metric-card"><small>صحة الاختبار</small><div class="metric">80.55%</div></div>
+    <div class="metric-card"><small>Precision</small><div class="metric">63.8%</div></div>
+    <div class="metric-card"><small>Recall</small><div class="metric">61.4%</div></div>
+    <div class="metric-card"><small>F1-Score</small><div class="metric">62.6%</div></div>
+    <div class="metric-card"><small>ROC-AUC</small><div class="metric">0.854</div></div>
+  </div>
+  <h3>مصفوفة الالتباس — الواقع مقابل توقع النموذج</h3>
+  <table><thead><tr><th>الواقع \ التوقع</th><th>توقع بقاء</th><th>توقع مغادرة</th></tr></thead><tbody>
+    <tr><td>بقي فعلًا</td><td>906 — صحيح</td><td>130 — إنذار خاطئ</td></tr>
+    <tr><td>غادر فعلًا</td><td>144 — لم يكتشفه النموذج</td><td>229 — صحيح</td></tr>
+  </tbody></table>
+  <div class="grid">
+    <div class="card"><b>مثال على Recall</b><br>غادر 373 عميلًا فعلًا في الاختبار؛ اكتشف النموذج 229 منهم. النسبة 229 ÷ 373 ≈ 61.4%.</div>
+    <div class="card"><b>مثال على Precision</b><br>توقع النموذج مغادرة 359 عميلًا؛ 229 منهم غادروا فعلًا. النسبة 229 ÷ 359 ≈ 63.8%.</div>
+  </div>
+  <div class="callout"><b>لا تخلطوا:</b> Accuracy هي نسبة التوقعات الصحيحة من كل العملاء؛ لا تعني أن النموذج اكتشف 80.55% من العملاء المغادرين. مقياس اكتشاف المغادرين هو Recall.</div>
+</section>
+
+<section class="page">
+  <h2>كيف نفسر المقاييس والرسوم؟</h2>
+  <table><thead><tr><th>المقياس</th><th>ماذا يسأل؟</th><th>قيمة مشروعنا</th></tr></thead><tbody>
+    <tr><td><span class="ltr">Accuracy</span></td><td>ما نسبة التوقعات الصحيحة من كل السجلات؟</td><td>80.55% على الاختبار.</td></tr>
+    <tr><td><span class="ltr">Precision</span></td><td>من توقعهم النموذج مغادرين، كم غادر فعلًا؟</td><td>63.8%.</td></tr>
+    <tr><td><span class="ltr">Recall</span></td><td>من المغادرين فعلًا، كم اكتشفهم النموذج؟</td><td>61.4%.</td></tr>
+    <tr><td><span class="ltr">F1-Score</span></td><td>كيف نوازن بين Precision وRecall في رقم واحد؟</td><td>62.6%.</td></tr>
+    <tr><td><span class="ltr">ROC-AUC</span></td><td>هل يستطيع ترتيب/تمييز الفئتين عبر حدود قرار مختلفة؟</td><td>0.854، وليس Accuracy 85.4%.</td></tr>
+  </tbody></table>
+  <h3>قراءة الرسوم في الواجهة</h3>
+  <ul>
+    <li><b>بطاقات المقاييس:</b> تعرض قيم النموذج المحفوظ؛ قارنوا مقياس الاختبار ولا تعتمدوا على التدريب وحده.</li>
+    <li><b>مصفوفة الالتباس:</b> توضح أعداد الحالات الصحيحة والإنذارات الخاطئة والحالات التي لم يكتشفها النموذج.</li>
+    <li><b>مخططات صفحة التحليل:</b> تلخص الملف المرفوع والعملاء المعروضين في ذلك التحليل، ولا تعبر وحدها عن جودة النموذج.</li>
+  </ul>
+  <div class="callout">ظهور 100% لعميل منفرد في لقطة شاشة لا يعني أن دقة النموذج العامة 100%. هذا مثال من شاشة تحليل، وليس مقياس الاختبار.</div>
+  <h3>كيف نتكلم عن النتيجة؟</h3>
+  <p>«على تقسيم الاختبار الموجود، كانت صحة النموذج 80.55%، واكتشف 61.4% من العملاء المغادرين. هذا يبين أداءً مفيدًا للتجربة، لكنه لا يثبت الأداء على شركة حقيقية أو على بيانات مستقبلية.»</p>
+</section>
+
+<section class="page">
+  <h2>9. مصطلحات البحث العلمي وعلاقتها برَصْد</h2>
+  <div class="term"><h3>Literature Review — مراجعة الأدبيات</h3><p>عرض منظم لما كتبته الدراسات عن المشكلة والطرق المستخدمة. في رَصْد نعرض دراسات توقع التسرب، اختلال الفئات، والنماذج. وجود قائمة مراجع وحده لا يكفي؛ يجب بيان صلة كل دراسة بالمشروع.</p></div>
+  <div class="term"><h3>Related Works — الأعمال ذات الصلة</h3><p>أبحاث محددة نستخدمها للمقارنة أو توضيح الخلفية. مثل دراسة [3] عن اختلال الفئات، وهي مرتبطة باستخدام SMOTE.</p></div>
+  <div class="term"><h3>Research Gap — الفجوة البحثية</h3><p>جانب لم تعالجه الأعمال السابقة بما يكفي. لا تثبت ملفاتنا وجود فجوة علمية جديدة في المجال كله. يمكن وصف نطاق مشروعنا بأنه وصل التنبؤ بواجهة عمل تعرض النتائج، دون ادعاء أن هذا أول نظام يفعل ذلك.</p></div>
+  <div class="term"><h3>Methodology — المنهجية</h3><p>الخطوات التي اتبعناها للوصول إلى النتيجة: مصدر البيانات المتاح، التجهيز، التقسيم، SMOTE على التدريب، إعداد XGBoost، ثم قياس الاختبار.</p></div>
+  <div class="term"><h3>Results — النتائج</h3><p>ما قاسه المشروع فعلًا. هنا: مقاييس النموذج على تقسيم اختبار واحد، ومصفوفة الالتباس. لا نخلطها بصورة من تحليل عميل واحد.</p></div>
+  <div class="term"><h3>Contributions — المساهمات</h3><p>ما نفّذه الفريق ويستطيع إثباته: دمج واجهة وخلفية وخدمة نموذج، رفع ملف، تحليل، وحفظ/عرض نتائج. ليس من مساهمتنا اختراع XGBoost أو SMOTE.</p></div>
+  <div class="callout">لم يوثّق المشروع طريقة بحث منهجية وقواعد اختيار الدراسات؛ لذلك لا تصفوا مراجعة الأدبيات بأنها Systematic Review. سمّوها مراجعة/مسحًا موجّهًا ما لم تستكملوا بروتوكول البحث.</div>
+</section>
+
+<section class="page">
+  <h2>10. دراسات سابقة مرتبطة بالمشروع (1–6)</h2>
+  <p>الملخصات التالية تشرح موضوع كل عمل وعلاقته بالمشروع، ولا تنسب نتائج رقمية لم تُراجع في نص الورقة.</p>
+  <div class="work"><div class="work-title">[1] Hadden وآخرون (2007)</div><p>نظرة عامة على إدارة تسرب العملاء وأنظمة دعمها. تساعد في وضع التنبؤ ضمن عملية متابعة العملاء.</p></div>
+  <div class="work"><div class="work-title">[2] Coussement وVan den Poel (2008)</div><p>توقع التسرب في خدمات الاشتراك باستخدام SVM ومقارنة طرق اختيار إعداداته.</p></div>
+  <div class="work"><div class="work-title">[3] Burez وVan den Poel (2009)</div><p>موضوعها عدم توازن فئتي البقاء والمغادرة في توقع التسرب؛ ترتبط بموضوع SMOTE لدينا.</p></div>
+  <div class="work"><div class="work-title">[4] Tsai وLu (2009)</div><p>تتناول استخدام شبكات عصبية هجينة لتوقع تسرب العملاء؛ طريقة مختلفة عن XGBoost.</p></div>
+  <div class="work"><div class="work-title">[5] Huang وآخرون (2012)</div><p>تتناول توقع التسرب في قطاع الاتصالات، وهو مجال بيانات مشروع رَصْد.</p></div>
+  <div class="work"><div class="work-title">[6] Verbeke وآخرون (2012)</div><p>تتناول التنبؤ من زاوية القيمة التجارية؛ مشروع رَصْد لا يقيس ربح حملة فعلية.</p></div>
+</section>
+
+<section class="page">
+  <h2>دراسات سابقة أخرى مرتبطة بالمشروع (7–12)</h2>
+  <div class="work"><div class="work-title">[7] Keramati وآخرون (2014)</div><p>تتناول استخدام تقنيات تنقيب البيانات لتوقع التسرب في قطاع الاتصالات.</p></div>
+  <div class="work"><div class="work-title">[8] Kim وآخرون (2014)</div><p>تتناول تحليل شبكة كبيرة في سياق تسرب الاتصالات؛ مشروعنا يستخدم خصائص اشتراك العميل.</p></div>
+  <div class="work"><div class="work-title">[9] Vafeiadis وآخرون (2015)</div><p>موضوعها مقارنة تقنيات تعلم آلي لتوقع تسرب العملاء.</p></div>
+  <div class="work"><div class="work-title">[10] Amin وآخرون (2016)</div><p>تتناول مقارنة طرق معالجة اختلال الفئات في حالة توقع تسرب العملاء.</p></div>
+  <div class="work"><div class="work-title">[11] Ahmad وآخرون (2019)</div><p>تتناول توقع التسرب باستخدام تعلم الآلة في منصة بيانات كبيرة.</p></div>
+  <div class="work"><div class="work-title">[12] Chen وGuestrin (2016)</div><p>المرجع التقني الذي يشرح XGBoost، الخوارزمية المستخدمة في نموذج المشروع.</p></div>
+  <div class="callout"><b>الخلاصة:</b> تتناول الأعمال موضوع التسرب، أنواع النماذج، اختلال الفئات، وبيانات الاتصالات. لا تقارنوا أرقامها مباشرة بنتائجنا؛ تختلف البيانات والاختبارات. تم التحقق من بيانات النشر وDOI، أما ادعاء نتائج تفصيلية فيتطلب مراجعة النص أو الملخص.</div>
+</section>
+
+<section class="page">
+  <h2>11. مساهمات المشروع ونقاط القوة والحدود</h2>
+  <h3>ما الذي نفّذه الفريق؟</h3>
+  <ul>
+    <li>واجهة ويب عربية/إنجليزية لرفع بيانات العملاء ومشاهدة النتائج.</li>
+    <li>ربط الواجهة بخلفية API وخدمة منفصلة لتشغيل نموذج Python.</li>
+    <li>تجهيز نموذج توقع تسرب وتقييمه بمقاييس ومصفوفة التباس.</li>
+    <li>عرض ملخصات ومخاطر لتسهيل ترتيب متابعة العملاء.</li>
+  </ul>
+  <h3>ما الذي يميز التنفيذ؟</h3>
+  <p>المشروع ليس ملف نموذج منفردًا؛ بل يربط إدخال البيانات والتحقق منها بالتنبؤ ثم بعرض نتيجة يستطيع الموظف مراجعتها. هذه مساهمة تنفيذية/تطبيقية. لا نقول إن الخوارزمية جديدة أو إن الأداء يتفوق على كل الأبحاث السابقة.</p>
+  <h3>نقاط القوة</h3>
+  <div class="grid">
+    <div class="card">خطوات متكاملة بدل تشغيل النموذج يدويًا فقط.</div>
+    <div class="card">عرض مفهوم لمستوى الخطر والنتائج.</div>
+    <div class="card">حفظ المقاييس ووجود اختبار منفصل عن التدريب.</div>
+    <div class="card">إبقاء قرار التواصل مع العميل بيد الفريق.</div>
+  </div>
+</section>
+
+<section class="page">
+  <h2>القيود وما يمكن تطويره</h2>
+  <table><thead><tr><th>الحد الحالي</th><th>ما الخطوة المناسبة؟</th></tr></thead><tbody>
+    <tr><td>مصدر البيانات ورخصتها غير موثقين داخل الملفات.</td><td>استكمال رابط المصدر وشروط الاستخدام قبل التسليم أو النشر.</td></tr>
+    <tr><td>النتيجة من تقسيم عشوائي واحد، وليس من شركة أو فترة زمنية مستقلة.</td><td>تجربة زمنية واختبار خارجي على بيانات مصرح بها.</td></tr>
+    <tr><td>لا توجد مقارنة محفوظة بين خوارزميات مختلفة.</td><td>مقارنة عادلة مع نماذج مناسبة وبنفس تقسيم البيانات والمقاييس.</td></tr>
+    <tr><td>SMOTE مع خصائص فئوية مرمزة قد يصنع تركيبات غير واقعية.</td><td>مقارنة بدائل مناسبة للبيانات الفئوية والتحقق من واقعية الأمثلة الناتجة.</td></tr>
+    <tr><td>الأسباب الظاهرة في الشاشة تقريبية وليست تفسيرًا سببيًا.</td><td>إضافة طريقة تفسير موثقة واختبار استقرارها، إن احتاجها المشروع.</td></tr>
+  </tbody></table>
+  <h3>كلام قصير عن المساهمة</h3>
+  <div class="good">«ساهمنا في بناء مسار متكامل يبدأ برفع بيانات العملاء، ثم تقدير خطر التسرب بنموذج XGBoost، وينتهي بعرض النتيجة لفريق خدمة العملاء. مساهمتنا في الدمج والتطبيق، وليست ابتكار الخوارزمية.»</div>
+  <div class="callout">لا تدّعوا أن الحملة قللت التسرب أو زادت الأرباح؛ ملفات المشروع لا تحتوي تجربة تثبت ذلك.</div>
+</section>
+
+<section class="page">
+  <h2>معلومات تحتاج استكمالًا قبل المناقشة</h2>
+  <p>هذه ليست حقائق ناقصة نخمنها؛ الأفضل أن نذكر حدود التوثيق بوضوح ونطلب من الفريق استكمالها.</p>
+  <table><thead><tr><th>ما لا تثبته الملفات المتاحة</th><th>إجابة صادقة ومختصرة</th></tr></thead><tbody>
+    <tr><td>رابط تنزيل بيانات التدريب والترخيص الأصلي.</td><td>«الملف موجود، لكن المصدر والترخيص غير موثقين لدينا حاليًا.»</td></tr>
+    <tr><td>السبب التاريخي لاختيار الفكرة أو كل تقنية.</td><td>«نشرح ملاءمة الفكرة والتقنية لوظيفة النظام؛ سبب الاختيار وقتها غير محفوظ.»</td></tr>
+    <tr><td>ملف Figma أو اختبار UX رسمي مع مستخدمين.</td><td>«لدينا لقطات من التطبيق، لكن لا نقدم تصميمًا أو نتائج اختبار غير موجودة.»</td></tr>
+    <tr><td>اختبار خارجي على بيانات شركة أو فترة مستقبلية.</td><td>«النتائج من تقسيم واحد لملف التدريب؛ لم نثبت الأداء على شركة حقيقية.»</td></tr>
+    <tr><td>مقارنة عادلة بين XGBoost وخوارزميات بديلة.</td><td>«نموذجنا الحالي XGBoost، لكن لم نوثق تجربة مقارنة تثبت أنه الأفضل.»</td></tr>
+    <tr><td>أثر حملة حقيقية على تقليل التسرب أو زيادة الأرباح.</td><td>«لا توجد تجربة تقيس أثرًا تجاريًا؛ النظام يعرض التوقعات لدعم المتابعة.»</td></tr>
+    <tr><td>بروتوكول بحث شامل لاختيار الدراسات السابقة.</td><td>«لدينا أعمال ذات صلة، لكن قواعد البحث والاختيار غير موثقة كمراجعة منهجية.»</td></tr>
+  </tbody></table>
+  <div class="good">قاعدة المناقشة: اشرحوا ما تم، واذكروا ما لم يتم، ثم اقترحوا خطوة قابلة للتنفيذ لاستكماله.</div>
+</section>
+
+<section class="page">
+  <h2>نص تدريبي لشرح المشروع في دقيقتين</h2>
+  <div class="good">
+    <p>«مشروعنا رَصْد هو تطبيق ويب يساعد فريق خدمة العملاء على ترتيب العملاء حسب احتمال ترك الخدمة. يرفع المستخدم ملف بيانات، فتتحقق الخلفية من الطلب وترسله إلى خدمة Python التي تستخدم نموذج XGBoost المحفوظ. يعود الاحتمال والنتيجة إلى الواجهة لعرض ملخص وقائمة للعملاء.</p>
+    <p>درّبنا النموذج على ملف فيه 7,043 سجلًا، واستخدمنا 18 خاصية، ثم جهزناها إلى أعمدة رقمية. قسّمنا البيانات إلى تدريب واختبار بنسبة 80/20، وعالجنا قلة أمثلة المغادرين باستخدام SMOTE على التدريب فقط.</p>
+    <p>في الاختبار كانت Accuracy 80.55%، وPrecision 63.8%، وRecall 61.4%، وF1 62.6%، وROC-AUC 0.854. هذا اختبار تقسيم واحد وليس تجربة على شركة حقيقية. مساهمتنا هي ربط النموذج بمسار ويب واضح لعرض النتائج؛ لم نخترع خوارزمية XGBoost. ومصدر البيانات يحتاج إلى توثيق إضافي.»</p>
+  </div>
+  <h3>قبل المناقشة</h3>
+  <ul>
+    <li>تدربوا على شرح كل شاشة أثناء تشغيل النسخة التي ستعرضونها.</li>
+    <li>احفظوا معنى Precision وRecall، ولا تساووا بينهما وبين Accuracy.</li>
+    <li>اذكروا أرقام الاختبار وحدوده كما هي؛ لا تضيفوا نسبة أو نجاحًا تجاريًا غير مقاس.</li>
+    <li>جهزوا مصدر البيانات، أسماء الفريق، وأي ملف Figma أو تجربة مستخدم فعلية إن كانت متوفرة لديهم.</li>
+  </ul>
+</section>
+
+<section class="page">
+  <h2>12. أسئلة المناقشة: الفكرة والنظام</h2>
+  <div class="qa"><h3>ما المشكلة التي يعالجها رَصْد؟</h3><p>يساعد فريق خدمة العملاء على ترتيب العملاء حسب احتمال ترك الخدمة، بدل مراجعة كل السجلات يدويًا. التوقع أداة مساعدة وليس قرارًا أكيدًا.</p></div>
+  <div class="qa"><h3>لماذا اخترتم هذا المشروع؟</h3><p>لا يوجد في الملفات توثيق للسبب التاريخي لاختيار الفريق. يمكن شرح أهمية الفكرة: تجمع مشكلة عملية مع تحليل بيانات وواجهة تعرض النتيجة.</p></div>
+  <div class="qa"><h3>كيف يعمل النظام من البداية للنهاية؟</h3><p>يسجل المستخدم الدخول ويرفع الملف؛ تتحقق الخلفية منه، وترسله لخدمة Python والنموذج، ثم تعود النتائج ليحفظها النظام ويعرضها في الواجهة.</p></div>
+  <div class="qa"><h3>ما دور React وLaravel وFastAPI كلٌّ على حدة؟</h3><p>React تعرض الشاشات وتتفاعل مع المستخدم، وLaravel يدير الدخول والتحقق والتخزين ومسارات API، وFastAPI يستقبل طلب النموذج ويشغّل منطق التنبؤ في Python.</p></div>
+  <div class="qa"><h3>كيف تنتقل عملية التحليل بين الأجزاء؟</h3><p>الواجهة ترسل الملف إلى <span class="ltr">/api/validate</span> ثم <span class="ltr">/api/analyze</span>. Laravel يرسله إلى خدمة AI، يستقبل النتيجة ويحفظها، ثم تعرضها الواجهة من مسارات التحليل.</p></div>
+  <div class="qa"><h3>ما الفرق بين التدريب والتنبؤ داخل الموقع؟</h3><p>التدريب يستخدم بيانات معروفة الإجابة لبناء النموذج. الموقع لا يعيد التدريب عند كل رفع؛ بل يستخدم النموذج المحفوظ لتوقع العملاء في الملف الجديد.</p></div>
+  <div class="qa"><h3>هل النموذج يتصل بالمتصفح مباشرة؟</h3><p>لا. الطلب يمر عبر API والخدمة الداخلية؛ الواجهة تعرض ما تعيده الخلفية.</p></div>
+  <div class="qa"><h3>ماذا يحدث إذا كان الملف ناقصًا أو فيه أخطاء؟</h3><p>نقص الأعمدة المطلوبة يمنع التحليل كله. الصفوف ذات القيم المانعة أو المعرّفات المكررة تُستبعد، بينما أخطاء الهاتف والبريد تظهر كتحذير ولا تمنع التنبؤ.</p></div>
+  <div class="qa"><h3>هل الإرسال التجريبي يرسل رسالة حقيقية؟</h3><p>لا. وضع <span class="ltr">dryrun</span> الافتراضي لا يرسل شيئًا. الإرسال الفعلي يحتاج تفعيل <span class="ltr">live</span> وإعداد SMTP للبريد أو بيانات Twilio للرسائل؛ لا نؤكد إعداد مزوّد حقيقي في هذه الحزمة.</p></div>
+  <div class="qa"><h3>ما الذي نحتاج استكماله قبل التسليم؟</h3><p>أسماء الفريق والجامعة والمشرف، ومصدر البيانات وترخيصها، وتجربة عملية للشاشات التي ستعرضونها.</p></div>
+</section>
+
+<section class="page">
+  <h2>أسئلة المناقشة: البيانات والنموذج</h2>
+  <div class="qa"><h3>ما نوع تعلم الآلة في المشروع؟</h3><p>تعلم إشرافي وتصنيف ثنائي؛ يتعلم النموذج من سجلات معها إجابة معروفة (<span class="ltr">Churn=Yes/No</span>) ثم يتوقع واحدة من الفئتين.</p></div>
+  <div class="qa"><h3>ما الفرق بين Feature وLabel؟</h3><p>الـFeature معلومة تساعد النموذج، مثل مدة الاشتراك. الـLabel هو الجواب الذي نريد توقعه، وهو مغادرة العميل أو بقاؤه.</p></div>
+  <div class="qa"><h3>لماذا نجهز البيانات قبل التدريب؟</h3><p>حتى تكون الأعمدة والقيم مفهومة للنموذج، وحتى لا يختلف ترتيب الخصائص بين التدريب والتوقع.</p></div>
+  <div class="qa"><h3>لماذا نستخدم SMOTE؟</h3><p>لأن المغادرين أقل من الباقين في بيانات التدريب. ينشئ SMOTE أمثلة تدريبية صناعية للفئة الأقل؛ لا يعني أنه يضيف عملاء حقيقيين.</p></div>
+  <div class="qa"><h3>هل استخدمنا SMOTE على الاختبار؟</h3><p>لا، يستخدم داخل خط التدريب فقط. لو عالجنا الاختبار كأنه تدريب لن يكون قياس الأداء عادلًا.</p></div>
+  <div class="qa"><h3>لماذا XGBoost؟ وهل أثبتنا أنه الأفضل؟</h3><p>هو النموذج الموجود في التدريب والتطبيق. يبني أشجارًا متتابعة لتحسين التوقعات، لكننا لا نملك مقارنة تثبت أنه الأفضل من خوارزميات أخرى.</p></div>
+  <div class="qa"><h3>ما إعداداته الأساسية؟</h3><p>100 شجرة، عمق أقصى 5، ومعدل تعلم 0.1، وبذرة عشوائية 42.</p></div>
+  <div class="qa"><h3>ما دور المكتبات في كود التدريب؟</h3><p><span class="ltr">pandas</span> تقرأ الجدول، و<span class="ltr">scikit-learn</span> يقسم البيانات ويحسب المقاييس، و<span class="ltr">imbalanced-learn</span> يطبق SMOTE، و<span class="ltr">XGBoost</span> يبني المصنف، و<span class="ltr">joblib</span> يحفظه.</p></div>
+  <div class="qa"><h3>ما دور مكتبات الواجهة؟</h3><p><span class="ltr">React Router DOM</span> ينظم الصفحات، و<span class="ltr">React Query</span> يدير طلبات البيانات، و<span class="ltr">i18next</span> يدير الترجمة، و<span class="ltr">Recharts</span> يرسم الرسوم.</p></div>
+  <div class="qa"><h3>هل يحتاج ملف التوقع إلى عمود Churn؟</h3><p>لا. هذا هو الجواب الذي يحاول النموذج توقعه؛ ملف العميل الجديد يضم الخصائص التي يستخدمها النموذج.</p></div>
+  <div class="qa"><h3>ماذا تعني مستويات منخفض ومتوسط ومرتفع؟</h3><p>حدود لعرض احتمال المغادرة: أقل من 30% منخفض، 30% إلى أقل من 50% متوسط، و50% فأكثر مرتفع.</p></div>
+  <div class="qa"><h3>هل سبب الخطر المعروض يثبت لماذا غادر العميل؟</h3><p>لا. الأسباب المعروضة تقريبية، ولا تثبت سببًا حقيقيًا أو علاقة سببية.</p></div>
+</section>
+
+<section class="page">
+  <h2>أسئلة المناقشة: النتائج والتقييم</h2>
+  <div class="qa"><h3>هل 80.55% تعني أن النموذج اكتشف 80.55% من المغادرين؟</h3><p>لا؛ هذه Accuracy، أي نسبة الصحيح من جميع العملاء. نسبة اكتشاف المغادرين هي Recall وتساوي 61.4%.</p></div>
+  <div class="qa"><h3>ماذا تعني مصفوفة الالتباس؟</h3><p>من 1,409 سجلًا: 906 بَقوا وتوقع النموذج بقاءهم، و229 غادروا وتوقع مغادرتهم. أخطأ بإنذار لـ130 ممن بقوا، وفوّت 144 ممن غادروا.</p></div>
+  <div class="qa"><h3>ما الفرق بين Precision وRecall؟</h3><p>Precision: من كل من قال النموذج إنهم سيغادرون، كم غادر فعلًا (63.8%). Recall: من كل من غادر فعلًا، كم اكتشف النموذج (61.4%).</p></div>
+  <div class="qa"><h3>ما فائدة F1-Score؟</h3><p>رقم واحد يوازن بين Precision وRecall. قيمته 62.6% في اختبارنا.</p></div>
+  <div class="qa"><h3>هل ROC-AUC 0.854 تعني Accuracy تساوي 85.4%؟</h3><p>لا. ROC-AUC يقيس تمييز النموذج بين الفئتين عبر حدود قرار مختلفة، وهو ليس نسبة التوقعات الصحيحة.</p></div>
+  <div class="qa"><h3>لماذا نتيجة عميل واحد 100%؟</h3><p>هي قيمة في شاشة تحليل مثال/عميل، ولا تمثل مقياس الأداء العام. الأداء يُشرح من مقاييس الاختبار.</p></div>
+  <div class="qa"><h3>هل اختبرناه على شركة اتصالات حقيقية؟</h3><p>لا يوجد في ملفات المشروع دليل على ذلك. المقاييس من تقسيم للملف التدريبي نفسه.</p></div>
+  <div class="qa"><h3>ما أهم حدّ في نتيجة الاختبار؟</h3><p>لدينا تقسيم عشوائي واحد، من دون اختبار خارجي أو زمني. نحتاج تقييمًا إضافيًا قبل استخدامه لاتخاذ قرارات حقيقية.</p></div>
+</section>
+
+<section class="page">
+  <h2>أسئلة المناقشة: الواجهة والتصميم</h2>
+  <div class="qa"><h3>ما الفرق بين UI وUX؟</h3><p>UI هي العناصر التي نراها ونضغط عليها. UX هي سهولة انتقال المستخدم من الدخول ورفع الملف إلى فهم النتيجة.</p></div>
+  <div class="qa"><h3>ما هو User Flow في رَصْد؟</h3><p>مسار المستخدم: يدخل، يختار الرفع، يرسل الملف، ينتظر التحليل، ثم يراجع النتائج.</p></div>
+  <div class="qa"><h3>هل لدينا Wireframe أو Prototype على Figma؟</h3><p>لا يوجد في المواد المتاحة ملف Figma يثبت ذلك. نعرض شاشات التطبيق الفعلية، ولا ننسب مخططًا أو نموذجًا أوليًا للفريق من دون ملف.</p></div>
+  <div class="qa"><h3>لماذا اللون البنفسجي وخط Tajawal؟</h3><p>الواجهة تستخدم البنفسجي لتمييز العناصر والعناوين، وتظهر العربية بخط Tajawal، بينما الإنجليزية تستخدم Plus Jakarta Sans. هذا وصف لما في الواجهة وتفسير لملاءمته؛ سبب الاختيار التاريخي غير موثق.</p></div>
+  <div class="qa"><h3>كيف نثبت أن التجربة سهلة؟</h3><p>نشرح ترتيب الخطوات ووضوح الرسائل في الشاشات، ونحتاج اختبارًا مع مستخدمين وملاحظاتهم إذا أردنا دليلًا رسميًا على سهولة الاستخدام.</p></div>
+  <div class="qa"><h3>هل صورة النتائج تثبت جودة UX أو ML؟</h3><p>هي توضح شكل شاشة واحدة فقط؛ لا تثبت سهولة الاستخدام من دون اختبار مستخدمين، ولا تثبت أداء النموذج من دون مقاييس الاختبار.</p></div>
+</section>
+
+<section class="page">
+  <h2>أسئلة المناقشة: البحث العلمي والمساهمات</h2>
+  <div class="qa"><h3>ما الفرق بين Literature Review وRelated Works؟</h3><p>مراجعة الأدبيات تجمع وتربط موضوع الدراسات. والأعمال ذات الصلة هي الدراسات المحددة التي نستشهد بها؛ مثل الدراسات الـ12 في هذا الدليل.</p></div>
+  <div class="qa"><h3>ما هي Research Gap في مشروعنا؟</h3><p>لا ندّعي فجوة علمية جديدة في المجال. نطاقنا التطبيقي هو ربط التنبؤ بواجهة تساعد على عرض النتائج ومراجعتها؛ يلزم بحث موثق لمقارنة ذلك بما هو منشور.</p></div>
+  <div class="qa"><h3>ما المقصود بـ Methodology؟</h3><p>الطريقة التي نفذنا بها العمل: بيانات، تجهيز، تقسيم، SMOTE على التدريب، تدريب XGBoost، ثم تقييمه.</p></div>
+  <div class="qa"><h3>ما الفرق بين Results وContributions؟</h3><p>Results هي الأرقام التي قسناها. Contributions هي الأشياء التي نفذناها، مثل الواجهة وتكامل النظام مع خدمة التنبؤ.</p></div>
+  <div class="qa"><h3>هل المشروع ابتكر خوارزمية جديدة؟</h3><p>لا. استخدمنا XGBoost وSMOTE المعروفين؛ مساهمتنا في التطبيق والربط وعرض النتيجة.</p></div>
+  <div class="qa"><h3>لماذا لا نقارن نتائجنا مباشرة بأوراق Related Works؟</h3><p>لأن البيانات والخصائص وتقسيم الاختبار قد تختلف. المقارنة تحتاج تجربة موحدة أو مقارنة حذرة من نصوص الأوراق.</p></div>
+  <div class="qa"><h3>هل مراجعة الأدبيات عندنا منهجية؟</h3><p>قواعد البحث والاختيار غير موثقة، لذلك لا نسميها Systematic Review؛ نحتاج توثيق قواعد بحث واضحة لإثبات ذلك.</p></div>
+</section>
+
+<section class="page">
+  <h2>13. قاموس التقنيات: الواجهة والخادم</h2>
+  <table><thead><tr><th>المصطلح</th><th>المعنى المبسط والمثال في رَصْد</th></tr></thead><tbody>
+    <tr><td><span class="ltr">TypeScript</span></td><td>لغة الواجهة المستخدمة في ملفات <span class="ltr">.ts/.tsx</span>؛ تضيف أنواعًا للبيانات التي تتبادلها الصفحات.</td></tr>
+    <tr><td><span class="ltr">React</span></td><td>مكتبة لبناء الشاشات من مكونات؛ صفحة الرفع مكوّنة من عنوان وخطوات ومنطقة اختيار الملف.</td></tr>
+    <tr><td><span class="ltr">React Router DOM</span></td><td>ينقل المستخدم بين صفحات الدخول والرفع والنتائج والإعدادات.</td></tr>
+    <tr><td><span class="ltr">TanStack React Query</span></td><td>يدير تحميل بيانات API وتحديثها وتخزينها المؤقت؛ مثال ذلك جلب التحليلات السابقة.</td></tr>
+    <tr><td><span class="ltr">i18next / react-i18next</span></td><td>نظام ترجمة وربطه بمكونات الواجهة؛ يستخدم لعرض النصوص العربية والإنجليزية.</td></tr>
+    <tr><td><span class="ltr">Recharts</span></td><td>مكتبة رسوم بيانية؛ تعرض توزيع الخطر والعقود في النتائج.</td></tr>
+    <tr><td><span class="ltr">Radix UI</span></td><td>مكونات تفاعلية للحوار والقوائم؛ يستخدم Dialog في درج العميل وPopover للتلميحات.</td></tr>
+    <tr><td><span class="ltr">Lucide React</span></td><td>مجموعة أيقونات تظهر في شريط التنقل والأزرار.</td></tr>
+    <tr><td><span class="ltr">Tailwind CSS</span></td><td>أصناف تنسيق صغيرة تحدد اللون والمسافة والتخطيط؛ مستخدمة في مكونات الواجهة.</td></tr>
+    <tr><td><span class="ltr">Vite</span></td><td>يشغّل الواجهة أثناء التطوير ويبني ملفات الإنتاج.</td></tr>
+    <tr><td><span class="ltr">PHP / Laravel</span></td><td>PHP لغة الخادم، وLaravel إطار التطبيق؛ يستقبل طلبات الدخول والتحليل ويحفظ النتائج.</td></tr>
+    <tr><td><span class="ltr">MySQL / MariaDB</span></td><td>محركات قواعد بيانات علائقية يدعمها إعداد Laravel؛ ملف الإعداد النموذجي يختار MySQL، والمحرك الفعلي يتبع إعداد التشغيل.</td></tr>
+    <tr><td><span class="ltr">API</span></td><td>مسارات تبادل الطلبات والردود؛ الواجهة تطلب من Laravel، وLaravel يتصل بخدمة AI.</td></tr>
+    <tr><td><span class="ltr">fetch / FormData</span></td><td><span class="ltr">fetch</span> يرسل طلب HTTP من المتصفح، و<span class="ltr">FormData</span> يرفق الملف في طلب التحقق أو التحليل.</td></tr>
+    <tr><td><span class="ltr">SMTP</span></td><td>بروتوكول إرسال البريد الذي يستخدمه مسار حملات البريد إذا تم تمكينه وضبط بياناته.</td></tr>
+    <tr><td><span class="ltr">Twilio API</span></td><td>خدمة خارجية يرسل إليها Laravel طلبات SMS/WhatsApp في وضع التشغيل الفعلي وبعد ضبط بياناتها؛ لا توجد حزمة Twilio مستقلة في Composer.</td></tr>
+  </tbody></table>
+</section>
+
+<section class="page">
+  <h2>13. قاموس التقنيات: البيانات والتنبؤ</h2>
+  <table><thead><tr><th>المصطلح</th><th>المعنى المبسط والمثال في رَصْد</th></tr></thead><tbody>
+    <tr><td><span class="ltr">Python</span></td><td>لغة كتابة التدريب وخدمة التنبؤ في مجلدي <span class="ltr">ai</span> و<span class="ltr">ai_service</span>.</td></tr>
+    <tr><td><span class="ltr">FastAPI</span></td><td>إطار خدمة HTTP في Python؛ يعرّف مساري فحص الملف والتحليل.</td></tr>
+    <tr><td><span class="ltr">Uvicorn</span></td><td>خادم يشغّل تطبيق FastAPI ليستقبل طلبات الخدمة.</td></tr>
+    <tr><td><span class="ltr">pandas</span></td><td>تقرأ بيانات العملاء وتتعامل معها كصفوف وأعمدة.</td></tr>
+    <tr><td><span class="ltr">NumPy</span></td><td>أدوات حساب رقمي ومصفوفات تستخدم أثناء تجهيز البيانات والنموذج.</td></tr>
+    <tr><td><span class="ltr">scikit-learn</span></td><td>مكتبة للتقسيم والترميز والمقاييس، مثل <span class="ltr">train_test_split</span> و<span class="ltr">LabelEncoder</span>.</td></tr>
+    <tr><td><span class="ltr">imbalanced-learn</span></td><td>إضافات تعلم آلة تشمل <span class="ltr">SMOTE</span> وخط معالجة مناسبًا للموازنة.</td></tr>
+    <tr><td><span class="ltr">XGBoost</span></td><td>خوارزمية الأشجار المعززة التي يتعلم بها مصنف مغادرة العميل.</td></tr>
+    <tr><td><span class="ltr">joblib</span></td><td>يحفظ النموذج وخط التجهيز إلى ملف ويعيد تحميلهما عند تشغيل الخدمة.</td></tr>
+    <tr><td><span class="ltr">openpyxl</span></td><td>يساعد pandas على قراءة ملفات Excel من نوع XLSX.</td></tr>
+    <tr><td><span class="ltr">python-multipart</span></td><td>اعتمادية لازمة لاستقبال الملفات المرفوعة عبر FastAPI <span class="ltr">UploadFile</span>.</td></tr>
+    <tr><td><span class="ltr">Pipeline</span></td><td>يرتب التحويل ثم SMOTE ثم المصنف كسلسلة واحدة تُستخدم في التدريب والتوقع.</td></tr>
+  </tbody></table>
+</section>
+
+<section class="page">
+  <h2>13. قاموس المصطلحات: البيانات والتدريب</h2>
+  <div class="term"><h3><span class="ltr">Customer Churn</span> — تسرب/مغادرة العميل</h3><p>إلغاء العميل خدمته أو تركها. مثالنا: الهدف <span class="ltr">Churn=Yes</span>.</p></div>
+  <div class="term"><h3><span class="ltr">Dataset</span> — مجموعة البيانات</h3><p>صفوف وأعمدة تمثل العملاء وخصائصهم؛ ملف التدريب يحوي 7,043 سجلًا.</p></div>
+  <div class="term"><h3><span class="ltr">Feature</span> — خاصية</h3><p>معلومة تدخل للنموذج، مثل مدة الاشتراك أو نوع العقد.</p></div>
+  <div class="term"><h3><span class="ltr">Label / Target</span> — الهدف</h3><p>الإجابة التي يتعلم النموذج توقعها؛ <span class="ltr">Churn</span> بقيمتي Yes وNo.</p></div>
+  <div class="term"><h3><span class="ltr">Preprocessing</span> — تجهيز البيانات</h3><p>فحص الأعمدة وتحويل القيم الفئوية إلى أرقام ليقبلها النموذج.</p></div>
+  <div class="term"><h3><span class="ltr">Encoding</span> — الترميز</h3><p>تحويل فئة مثل نوع العقد إلى قيم رقمية؛ المشروع يستخدم طرق ترميز ضمن تجهيز الخصائص.</p></div>
+  <div class="term"><h3><span class="ltr">Class Imbalance</span> — عدم توازن الفئات</h3><p>عدد الباقين أكبر من المغادرين (73.5% مقابل 26.5%) في ملفنا.</p></div>
+  <div class="term"><h3><span class="ltr">SMOTE</span></h3><p>طريقة لتكوين أمثلة تدريبية صناعية للفئة الأقل، لا لإضافة عملاء حقيقيين.</p></div>
+  <div class="term"><h3><span class="ltr">Training</span> — التدريب</h3><p>تعلم العلاقة بين الخصائص والإجابة من سجلات التدريب، وعددها 5,634.</p></div>
+  <div class="term"><h3><span class="ltr">Testing</span> — الاختبار</h3><p>قياس التوقع على سجلات لم تدخل التدريب؛ عددها 1,409 في التقسيم الحالي.</p></div>
+  <div class="term"><h3><span class="ltr">Random State</span> — بذرة عشوائية</h3><p>رقم يثبت جانبًا من الاختيار العشوائي لتسهيل تكرار التقسيم؛ هنا 42.</p></div>
+  <div class="term"><h3><span class="ltr">Data Leakage</span> — تسرب معلومات الاختبار</h3><p>وصول معلومات الاختبار إلى التدريب، فيجعل التقييم متفائلًا. وضع SMOTE في التدريب فقط يساعد على تجنبه.</p></div>
+</section>
+
+<section class="page">
+  <h2>قاموس المصطلحات: طريقة عمل النموذج</h2>
+  <div class="term"><h3><span class="ltr">Supervised Learning</span> — تعلم إشرافي</h3><p>تعلم من أمثلة معها إجابات صحيحة. في ملفنا يعرف النموذج قيمة Churn أثناء التدريب.</p></div>
+  <div class="term"><h3><span class="ltr">Binary Classification</span> — تصنيف ثنائي</h3><p>اختيار واحد من فئتين؛ عندنا بقاء العميل No أو مغادرته Yes.</p></div>
+  <div class="term"><h3><span class="ltr">Decision Tree</span> — شجرة قرار</h3><p>طريقة توقع تطرح أسئلة متتابعة عن الخصائص، مثل قيمة أو فئة، للوصول لتوقع. XGBoost يجمع أشجارًا متتابعة.</p></div>
+  <div class="term"><h3><span class="ltr">Gradient Boosting</span> — تعزيز تدريجي</h3><p>إضافة نماذج صغيرة بالتتابع، كل منها يحاول تحسين أخطاء السابق. هذه فكرة XGBoost.</p></div>
+  <div class="term"><h3><span class="ltr">Pipeline</span> — خط المعالجة</h3><p>تسلسل تجهيز البيانات ثم تنفيذ خطوات التدريب؛ يساعد على تطبيق الإعدادات نفسها في المسار المحدد.</p></div>
+  <div class="term"><h3><span class="ltr">LabelEncoder</span></h3><p>أداة لتحويل أسماء الفئات إلى أرقام في مراحل تجهيز بيانات المشروع.</p></div>
+  <div class="term"><h3><span class="ltr">One-Hot Encoding</span></h3><p>تحويل فئة مثل نوع العقد إلى أعمدة رقمية منفصلة. لا نضع ترتيبًا حسابيًا بين أسماء الفئات.</p></div>
+  <div class="term"><h3><span class="ltr">predict_proba</span></h3><p>دالة تعيد درجات/احتمالات الفئات؛ يستخدم النظام احتمال المغادرة لتحديد مستوى الخطر.</p></div>
+  <div class="term"><h3><span class="ltr">Inference</span> — استدلال/توقع</h3><p>استخدام النموذج المحفوظ على ملف جديد بعد التدريب؛ لا يعني تدريبًا جديدًا.</p></div>
+  <div class="term"><h3><span class="ltr">Threshold</span> — عتبة قرار</h3><p>حد يغير طريقة تحويل الاحتمال إلى فئة أو مستوى خطر. في واجهة رَصْد تعرض المستويات بحدود 30% و50%.</p></div>
+</section>
+
+<section class="page">
+  <h2>قاموس المصطلحات: التوقع ونتائجه</h2>
+  <div class="term"><h3><span class="ltr">XGBoost</span></h3><p>خوارزمية أشجار معززة؛ الأشجار المتتابعة تحسن ما أخطأت فيه الأشجار السابقة.</p></div>
+  <div class="term"><h3><span class="ltr">Model</span> — النموذج</h3><p>الناتج المتعلم من البيانات؛ رَصْد يحمل النموذج المحفوظ للتنبؤ بسجلات جديدة.</p></div>
+  <div class="term"><h3><span class="ltr">Inference / Prediction</span> — الاستدلال/التنبؤ</h3><p>استخدام نموذج مدرب لإعطاء توقع لعميل جديد، وليس إعادة تدريبه.</p></div>
+  <div class="term"><h3><span class="ltr">Probability</span> — الاحتمال</h3><p>درجة يخرجها النموذج لاحتمال الفئة؛ يعرض الموقع مستويات خطر بحسب حدود محددة.</p></div>
+  <div class="term"><h3><span class="ltr">Threshold</span> — عتبة</h3><p>حد لاتخاذ قرار أو تقسيم الدرجة؛ في الشاشة الخطر المرتفع يبدأ من 50%.</p></div>
+  <div class="term"><h3><span class="ltr">Accuracy</span> — صحة التوقعات</h3><p>عدد التوقعات الصحيحة مقسومًا على كل الحالات؛ اختبارنا 80.55%.</p></div>
+  <div class="term"><h3><span class="ltr">Precision</span> — دقة إنذارات المغادرة</h3><p>من كل من توقعهم النموذج مغادرين، كم غادر فعلًا؛ 63.8%.</p></div>
+  <div class="term"><h3><span class="ltr">Recall</span> — اكتشاف المغادرين</h3><p>من المغادرين فعلًا، كم اكتشفهم النموذج؛ 61.4%.</p></div>
+  <div class="term"><h3><span class="ltr">F1-Score</span></h3><p>مقياس يوازن بين Precision وRecall؛ 62.6% في الاختبار.</p></div>
+  <div class="term"><h3><span class="ltr">Confusion Matrix</span> — مصفوفة الالتباس</h3><p>جدول يوضح الصحيح والإنذار الخاطئ والحالات التي فاتت النموذج؛ لا يكتفي بنسبة واحدة.</p></div>
+  <div class="term"><h3><span class="ltr">ROC-AUC</span></h3><p>مقياس لتمييز الفئتين عبر حدود مختلفة؛ 0.854 لا تعني Accuracy 85.4%.</p></div>
+</section>
+
+<section class="page">
+  <h2>قاموس المصطلحات: الواجهة والبحث</h2>
+  <div class="term"><h3><span class="ltr">UI — User Interface</span> — واجهة المستخدم</h3><p>الأشياء المرئية والتفاعلية، مثل صفحة رفع الملف وزر التحليل والجدول.</p></div>
+  <div class="term"><h3><span class="ltr">UX — User Experience</span> — تجربة المستخدم</h3><p>سهولة إنجاز المهمة وفهم النتيجة من بداية الدخول حتى اتخاذ قرار المتابعة.</p></div>
+  <div class="term"><h3><span class="ltr">Wireframe</span> — مخطط أولي</h3><p>رسم لترتيب عناصر الشاشة قبل بنائها؛ لا نملك في المواد الحالية ملفًا يثبت أن Figma Wireframe استُخدم.</p></div>
+  <div class="term"><h3><span class="ltr">Prototype</span> — نموذج تفاعلي أولي</h3><p>تصميم للتجربة والنقر قبل تنفيذ التطبيق؛ لا تنسبوه للمشروع دون ملف تصميم.</p></div>
+  <div class="term"><h3><span class="ltr">User Flow</span> — مسار المستخدم</h3><p>ترتيب خطوات المستخدم؛ في رَصْد: دخول، رفع، تحليل، ثم مراجعة النتيجة.</p></div>
+  <div class="term"><h3><span class="ltr">API — Application Programming Interface</span></h3><p>طريقة منظمة لتبادل الطلبات والردود بين البرامج؛ الواجهة تطلب من Laravel، وLaravel ينسق مع خدمة التنبؤ.</p></div>
+  <div class="term"><h3><span class="ltr">Literature Review</span> — مراجعة الأدبيات</h3><p>تلخيص ومقارنة الدراسات السابقة التي تتناول مشكلة المشروع أو طرقه.</p></div>
+  <div class="term"><h3><span class="ltr">Related Works</span> — أعمال ذات صلة</h3><p>أوراق بحثية مرتبطة مباشرة بالموضوع أو المنهج؛ الدليل يعرض 12 عملًا.</p></div>
+  <div class="term"><h3><span class="ltr">Research Gap</span> — فجوة بحثية</h3><p>جانب لم تعالجه الدراسات بما يكفي؛ لا ندّعي فجوة علمية جديدة دون مراجعة منهجية.</p></div>
+  <div class="term"><h3><span class="ltr">Methodology / Results / Contributions</span></h3><p>المنهجية: كيف نفذنا العمل. النتائج: ما قسناه. المساهمات: ما بنيناه فعلًا.</p></div>
+</section>
+
+<section class="page">
+  <h2>14. المراجع — 1 من 2</h2>
+  <p class="small">بيانات العنوان والدورية وDOI لهذه المراجع متحققة ببليوغرافيًا. اقرؤوا الملخص أو النص قبل ذكر نتيجة تفصيلية لأي ورقة.</p>
+  <div class="citation">[1] J. Hadden, A. Tiwari, R. Roy, and D. Ruta, “Computer assisted customer churn management: State-of-the-art and future trends,” Computers &amp; Operations Research, vol. 34, no. 10, pp. 2902–2917, 2007. https://doi.org/10.1016/j.cor.2005.11.007</div>
+  <div class="citation">[2] K. Coussement and D. Van den Poel, “Churn prediction in subscription services: An application of support vector machines while comparing two parameter-selection techniques,” Expert Systems with Applications, vol. 34, no. 1, pp. 313–327, 2008. https://doi.org/10.1016/j.eswa.2006.09.038</div>
+  <div class="citation">[3] J. Burez and D. Van den Poel, “Handling class imbalance in customer churn prediction,” Expert Systems with Applications, vol. 36, no. 3, pp. 4626–4636, 2009. https://doi.org/10.1016/j.eswa.2008.05.027</div>
+  <div class="citation">[4] C.-F. Tsai and Y.-H. Lu, “Customer churn prediction by hybrid neural networks,” Expert Systems with Applications, vol. 36, no. 10, pp. 12547–12553, 2009. https://doi.org/10.1016/j.eswa.2009.05.032</div>
+  <div class="citation">[5] B. Huang, M. T. Kechadi, and B. Buckley, “Customer churn prediction in telecommunications,” Expert Systems with Applications, vol. 39, no. 1, pp. 1414–1425, 2012. https://doi.org/10.1016/j.eswa.2011.08.024</div>
+  <div class="citation">[6] W. Verbeke, K. Dejaeger, D. Martens, J. Hur, and B. Baesens, “New insights into churn prediction in the telecommunication sector: A profit driven data mining approach,” European Journal of Operational Research, vol. 218, no. 1, pp. 211–229, 2012. https://doi.org/10.1016/j.ejor.2011.09.031</div>
+</section>
+
+<section class="page">
+  <h2>14. المراجع — 2 من 2</h2>
+  <div class="citation">[7] A. Keramati et al., “Improved churn prediction in telecommunication industry using data mining techniques,” Applied Soft Computing, vol. 24, pp. 994–1012, 2014. https://doi.org/10.1016/j.asoc.2014.08.041</div>
+  <div class="citation">[8] K. Kim, C.-H. Jun, and J. Lee, “Improved churn prediction in telecommunication industry by analyzing a large network,” Expert Systems with Applications, vol. 41, no. 15, pp. 6575–6584, 2014. https://doi.org/10.1016/j.eswa.2014.05.014</div>
+  <div class="citation">[9] T. Vafeiadis, K. I. Diamantaras, G. Sarigiannidis, and K. Ch. Chatzisavvas, “A comparison of machine learning techniques for customer churn prediction,” Simulation Modelling Practice and Theory, vol. 55, pp. 1–9, 2015. https://doi.org/10.1016/j.simpat.2015.03.003</div>
+  <div class="citation">[10] A. Amin et al., “Comparing Oversampling Techniques to Handle the Class Imbalance Problem: A Customer Churn Prediction Case Study,” IEEE Access, vol. 4, pp. 7940–7957, 2016. https://doi.org/10.1109/ACCESS.2016.2619719</div>
+  <div class="citation">[11] A. Ahmad, A. Jafar, and K. Aljoumaa, “Customer churn prediction in telecom using machine learning in big data platform,” Journal of Big Data, vol. 6, Art. 28, 2019. https://doi.org/10.1186/s40537-019-0191-6</div>
+  <div class="citation">[12] T. Chen and C. Guestrin, “XGBoost: A Scalable Tree Boosting System,” Proceedings of the 22nd ACM SIGKDD International Conference on Knowledge Discovery and Data Mining, pp. 785–794, 2016. https://doi.org/10.1145/2939672.2939785</div>
+</section>
+
+</body>
+</html>
